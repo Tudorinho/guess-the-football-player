@@ -11,7 +11,7 @@ export function Footer({ refreshedOn }: { refreshedOn: DateKey }): JSX.Element {
                 Wikidata
             </a>
             , last updated on {longDate.format(new Date(refreshedOn))}.{' '}
-            <a className="underline" href="https://github.com/Tudorinho/guess-the-player">
+            <a className="underline" href="https://github.com/Tudorinho/guess-the-football-player">
                 Source code on GitHub
             </a>
         </footer>

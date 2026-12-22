@@ -4,7 +4,7 @@ import { emptyStats, recordResult } from '../engine/stats';
 import { makePlayer } from '../engine/testing';
 import { createStore, type Store } from './store';
 
-const KEY = 'guess-the-player:v1';
+const KEY = 'guess-the-football-player:v1';
 const today = '2027-01-04';
 const pool = [makePlayer({ id: 'A' }), makePlayer({ id: 'B' })];
 const game: Game = addGuess(createGame({ mode: 'daily', date: today, answerId: 'A', pool }), 'B');

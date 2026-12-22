@@ -1,6 +1,6 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "tudorinho/guess-the-player",
+    "name": "tudorinho/guess-the-football-player",
     "type": "project",
     "description": "Daily football guessing game with a coach that rates every guess.",
     "keywords": [

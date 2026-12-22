@@ -18,5 +18,5 @@ export function shareText(game: Game, url: string): string {
     const title = game.mode === 'daily' ? game.date : 'Practice';
     const score = gameStatus(game) === 'won' ? game.guessIds.length : 'X';
 
-    return [`Guess the Player ${title} ${score}/${MAX_GUESSES}`, ...rows, url].join('\n');
+    return [`Guess the Football Player ${title} ${score}/${MAX_GUESSES}`, ...rows, url].join('\n');
 }

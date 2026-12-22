@@ -7,7 +7,7 @@ beforeEach(() => localStorage.clear());
 afterEach(() => delete document.documentElement.dataset.theme);
 
 describe('sharing', () => {
-    const shared = 'Guess the Player 2027-01-04 2/6\n🟨⬛⬛🟩🟨\n🟩🟩🟩🟩🟩\nhttp://localhost:3000/';
+    const shared = 'Guess the Football Player 2027-01-04 2/6\n🟨⬛⬛🟩🟨\n🟩🟩🟩🟩🟩\nhttp://localhost:3000/';
 
     test('copies the result with the address of the page', async () => {
         const { user, guess } = openGame();

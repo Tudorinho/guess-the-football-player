@@ -1,8 +1,8 @@
-# Guess the Player
+# Guess the Football Player
 
 A daily football guessing game with a coach that tells you how good each guess really was.
 
-**[Play it](https://tudorinho.github.io/guess-the-player/)**
+**[Play it](https://tudorinho.github.io/guess-the-football-player/)**
 
 ![A finished game: four guesses compared with the mystery player, followed by the coach's report](docs/screenshot.png)
 
@@ -67,7 +67,7 @@ To run the browser tests against the exported site:
 
 ```bash
 npx playwright install chromium
-ASSET_URL=/guess-the-player npm run export
+ASSET_URL=/guess-the-football-player npm run export
 npm run e2e
 ```
 

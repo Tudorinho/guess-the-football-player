@@ -13,7 +13,9 @@ const url = 'https://example.test/';
 test('shares the result as squares, without naming anyone', () => {
     const game = ['B', 'A'].reduce(addGuess, createGame({ mode: 'daily', date: '2027-01-04', answerId: 'A', pool }));
 
-    expect(shareText(game, url)).toBe('Guess the Player 2027-01-04 2/6\n🟨⬛⬛🟩🟨\n🟩🟩🟩🟩🟩\nhttps://example.test/');
+    expect(shareText(game, url)).toBe(
+        'Guess the Football Player 2027-01-04 2/6\n🟨⬛⬛🟩🟨\n🟩🟩🟩🟩🟩\nhttps://example.test/',
+    );
 });
 
 test('a loss shows X, and a practice game shows no date', () => {
@@ -22,5 +24,5 @@ test('a loss shows X, and a practice game shows no date', () => {
         createGame({ mode: 'practice', date: '2027-01-04', answerId: 'A', pool }),
     );
 
-    expect(shareText(game, url).split('\n')[0]).toBe('Guess the Player Practice X/6');
+    expect(shareText(game, url).split('\n')[0]).toBe('Guess the Football Player Practice X/6');
 });

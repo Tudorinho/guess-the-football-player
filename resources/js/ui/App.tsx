@@ -51,7 +51,7 @@ export function App({ deps }: { deps: GameDeps }): JSX.Element {
         <>
             <header className="bg-cover text-white">
                 <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-4 py-4">
-                    <h1 className="font-display text-2xl md:text-3xl">Guess the Player</h1>
+                    <h1 className="font-display text-2xl md:text-3xl">Guess the Football Player</h1>
                     <div className="flex items-center gap-1">
                         <div className="mr-2 flex rounded-md bg-black/25 p-1">
                             {MODES.map(({ mode: option, label }) => (

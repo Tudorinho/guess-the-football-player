@@ -3,7 +3,7 @@ import { createServer } from 'node:http';
 import { extname, join, normalize } from 'node:path';
 
 // Serves the export the way GitHub Pages does: from a folder named after the repository.
-const base = '/guess-the-player/';
+const base = '/guess-the-football-player/';
 const root = join(import.meta.dirname, '..', 'dist');
 const port = Number(process.env.PORT ?? 4173);
 const types = {

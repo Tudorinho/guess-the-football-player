@@ -65,7 +65,7 @@ final class WikidataClient
         $values = implode(' ', array_map(fn (string $id): string => "wd:{$id}", $ids));
 
         /** @var list<non-empty-array<string, array{value: string}>> */
-        return Http::withUserAgent('guess-the-player-data-refresh')
+        return Http::withUserAgent('guess-the-football-player-data-refresh')
             ->accept('application/sparql-results+json')
             ->timeout(60)
             ->get(self::ENDPOINT, ['query' => sprintf(self::QUERY, $values)])

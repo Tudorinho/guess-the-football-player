@@ -56,7 +56,7 @@ class RefreshPlayersTest extends TestCase
         $this->artisan('players:refresh')->assertSuccessful();
 
         Http::assertSentCount(3);
-        Http::assertSent(fn (Request $request): bool => $request->hasHeader('User-Agent', 'guess-the-player-data-refresh'));
+        Http::assertSent(fn (Request $request): bool => $request->hasHeader('User-Agent', 'guess-the-football-player-data-refresh'));
     }
 
     public function test_a_second_refresh_keeps_the_launch_date_and_the_frozen_days(): void

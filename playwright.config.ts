@@ -7,7 +7,7 @@ export default defineConfig({
     forbidOnly: Boolean(process.env.CI),
     reporter: process.env.CI ? [['list'], ['github']] : 'list',
     use: {
-        baseURL: 'http://localhost:4173/guess-the-player/',
+        baseURL: 'http://localhost:4173/guess-the-football-player/',
         timezoneId: 'Europe/Bucharest',
         trace: 'retain-on-failure',
     },
@@ -17,7 +17,7 @@ export default defineConfig({
     ],
     webServer: {
         command: 'npm run serve:export',
-        url: 'http://localhost:4173/guess-the-player/',
+        url: 'http://localhost:4173/guess-the-football-player/',
         reuseExistingServer: !process.env.CI,
     },
 });

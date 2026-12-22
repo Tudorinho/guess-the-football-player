@@ -17,7 +17,7 @@ export interface Store {
  * All GitHub Pages projects of one account share the same storage, hence the prefix. The version
  * changes with the shape of the data, so that old data is left behind instead of misread.
  */
-const PREFIX = 'guess-the-player:v1';
+const PREFIX = 'guess-the-football-player:v1';
 
 /** Takes a function, because in some browsers merely touching blocked storage throws. */
 export function createStore(getStorage: () => Storage): Store {

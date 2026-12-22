@@ -1,0 +1,4 @@
+[
+    {"id": "Q18704542", "name": "Bukayo Saka", "birthDate": "2001-09-05", "nation": {"code": "ENG", "name": "England", "confederation": "UEFA"}, "club": "Arsenal", "league": "Premier League", "position": "FW", "active": true},
+    {"id": "Q1354960", "name": "Mohamed Salah", "birthDate": "1992-06-15", "nation": {"code": "EGY", "name": "Egypt", "confederation": "CAF"}, "club": "Liverpool", "league": "Premier League", "position": "FW", "active": true}
+]

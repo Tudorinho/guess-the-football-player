@@ -39,6 +39,7 @@ class PlayerResolverTest extends TestCase
             'plain' => ['Argentina national football team'],
             'association' => ["England men's national association football team"],
             'youth' => ['England national under-21 football team'],
+            'regional' => ['Basque Country regional football team'],
         ];
     }
 

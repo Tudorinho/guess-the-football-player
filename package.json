@@ -9,7 +9,8 @@
         "typecheck": "tsc --noEmit",
         "test": "vitest run",
         "export": "node scripts/check-no-dev-server.mjs && vite build && php artisan export",
-        "serve:export": "node e2e/server.mjs"
+        "serve:export": "node e2e/server.mjs",
+        "balance": "tsx scripts/balance.ts"
     },
     "devDependencies": {
         "@axe-core/playwright": "^4.14.1",

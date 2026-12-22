@@ -5,7 +5,7 @@ namespace App\Players;
 /** Turns the facts about a player into exactly one answer per attribute, or explains why it cannot. */
 final class PlayerResolver
 {
-    private const NATIONAL_TEAM = '/\bnational\b.*\bteam\b/i';
+    private const REPRESENTATIVE_TEAM = '/\b(national|regional)\b.*\bteam\b/i';
 
     /** @var list<string> */
     private array $errors = [];
@@ -66,7 +66,7 @@ final class PlayerResolver
         $leaguesByClub = [];
 
         foreach ($facts->memberships as $membership) {
-            if (preg_match(self::NATIONAL_TEAM, $membership->club->label) !== 1) {
+            if (preg_match(self::REPRESENTATIVE_TEAM, $membership->club->label) !== 1) {
                 $leaguesByClub[$this->nameOf($membership->club)] = $membership->leagues;
             }
         }

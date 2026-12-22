@@ -1,4 +1,3404 @@
 [
-    {"id": "Q18704542", "name": "Bukayo Saka", "birthDate": "2001-09-05", "nation": {"code": "ENG", "name": "England", "confederation": "UEFA"}, "club": "Arsenal", "league": "Premier League", "position": "FW", "active": true},
-    {"id": "Q1354960", "name": "Mohamed Salah", "birthDate": "1992-06-15", "nation": {"code": "EGY", "name": "Egypt", "confederation": "CAF"}, "club": "Liverpool", "league": "Premier League", "position": "FW", "active": true}
+    {
+        "id": "Q615",
+        "name": "Lionel Messi",
+        "birthDate": "1987-06-24",
+        "nation": {
+            "code": "ARG",
+            "name": "Argentina",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Inter Miami",
+        "league": "MLS",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q1911",
+        "name": "Olivier Giroud",
+        "birthDate": "1986-09-30",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Lille",
+        "league": "Ligue 1",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q11571",
+        "name": "Cristiano Ronaldo",
+        "birthDate": "1985-02-05",
+        "nation": {
+            "code": "POR",
+            "name": "Portugal",
+            "confederation": "UEFA"
+        },
+        "club": "Al-Nassr",
+        "league": "Saudi Pro League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q18962",
+        "name": "Adrien Rabiot",
+        "birthDate": "1995-04-03",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "AC Milan",
+        "league": "Serie A",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q26380",
+        "name": "Iago Aspas",
+        "birthDate": "1987-08-01",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Celta Vigo",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q26517",
+        "name": "Luis Suárez",
+        "birthDate": "1987-01-24",
+        "nation": {
+            "code": "URU",
+            "name": "Uruguay",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Inter Miami",
+        "league": "MLS",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q31981",
+        "name": "David Alaba",
+        "birthDate": "1992-06-24",
+        "nation": {
+            "code": "AUT",
+            "name": "Austria",
+            "confederation": "UEFA"
+        },
+        "club": "Udinese",
+        "league": "Serie A",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q39230",
+        "name": "Marquinhos",
+        "birthDate": "1994-05-14",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Paris Saint-Germain",
+        "league": "Ligue 1",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q43666",
+        "name": "Thomas Müller",
+        "birthDate": "1989-09-13",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "Vancouver Whitecaps",
+        "league": "MLS",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q48770",
+        "name": "Álvaro Morata",
+        "birthDate": "1992-10-23",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Leganés",
+        "league": "Segunda División",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q73360",
+        "name": "Thibaut Courtois",
+        "birthDate": "1992-05-11",
+        "nation": {
+            "code": "BEL",
+            "name": "Belgium",
+            "confederation": "UEFA"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q74548",
+        "name": "Chris Wood",
+        "birthDate": "1991-12-07",
+        "nation": {
+            "code": "NZL",
+            "name": "New Zealand",
+            "confederation": "OFC"
+        },
+        "club": "Nottingham Forest",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q80892",
+        "name": "Isco",
+        "birthDate": "1992-04-21",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Real Betis",
+        "league": "La Liga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q93563",
+        "name": "Luke Shaw",
+        "birthDate": "1995-07-12",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester United",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q104454",
+        "name": "Mario Götze",
+        "birthDate": "1992-06-03",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "Eintracht Frankfurt",
+        "league": "Bundesliga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q107365",
+        "name": "Manuel Neuer",
+        "birthDate": "1986-03-27",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "Bayern Munich",
+        "league": "Bundesliga",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q127452",
+        "name": "Dani Carvajal",
+        "birthDate": "1992-01-11",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Getafe",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q133903",
+        "name": "Virgil van Dijk",
+        "birthDate": "1991-07-08",
+        "nation": {
+            "code": "NED",
+            "name": "Netherlands",
+            "confederation": "UEFA"
+        },
+        "club": "Liverpool",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q142794",
+        "name": "Neymar",
+        "birthDate": "1992-02-05",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Santos",
+        "league": "Brasileirão",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q150268",
+        "name": "David de Gea",
+        "birthDate": "1990-11-07",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Fiorentina",
+        "league": "Serie A",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q151269",
+        "name": "Robert Lewandowski",
+        "birthDate": "1988-08-21",
+        "nation": {
+            "code": "POL",
+            "name": "Poland",
+            "confederation": "UEFA"
+        },
+        "club": "Chicago Fire",
+        "league": "MLS",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q152377",
+        "name": "Marco Reus",
+        "birthDate": "1989-05-31",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "LA Galaxy",
+        "league": "MLS",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q153786",
+        "name": "Edin Džeko",
+        "birthDate": "1986-03-17",
+        "nation": {
+            "code": "BIH",
+            "name": "Bosnia and Herzegovina",
+            "confederation": "UEFA"
+        },
+        "club": "Schalke 04",
+        "league": "Bundesliga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q160472",
+        "name": "Marc-André ter Stegen",
+        "birthDate": "1992-04-30",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "Ajax",
+        "league": "Eredivisie",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q161054",
+        "name": "Ivan Perišić",
+        "birthDate": "1989-02-02",
+        "nation": {
+            "code": "CRO",
+            "name": "Croatia",
+            "confederation": "UEFA"
+        },
+        "club": "PSV Eindhoven",
+        "league": "Eredivisie",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q161089",
+        "name": "İlkay Gündoğan",
+        "birthDate": "1990-10-24",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "Galatasaray",
+        "league": "Süper Lig",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q165772",
+        "name": "Harry Maguire",
+        "birthDate": "1993-03-05",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester United",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q166317",
+        "name": "Paulo Dybala",
+        "birthDate": "1993-11-15",
+        "nation": {
+            "code": "ARG",
+            "name": "Argentina",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Roma",
+        "league": "Serie A",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q188997",
+        "name": "Wojciech Szczęsny",
+        "birthDate": "1990-04-18",
+        "nation": {
+            "code": "POL",
+            "name": "Poland",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q196219",
+        "name": "Henrikh Mkhitaryan",
+        "birthDate": "1989-01-21",
+        "nation": {
+            "code": "ARM",
+            "name": "Armenia",
+            "confederation": "UEFA"
+        },
+        "club": "Inter Milan",
+        "league": "Serie A",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q209942",
+        "name": "Sadio Mané",
+        "birthDate": "1992-04-10",
+        "nation": {
+            "code": "SEN",
+            "name": "Senegal",
+            "confederation": "CAF"
+        },
+        "club": "Al-Nassr",
+        "league": "Saudi Pro League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q210453",
+        "name": "Thiago Silva",
+        "birthDate": "1984-09-22",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Fluminense",
+        "league": "Brasileirão",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q273715",
+        "name": "Jordan Henderson",
+        "birthDate": "1990-06-17",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Chelsea",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q276091",
+        "name": "Koke",
+        "birthDate": "1992-01-08",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Atlético Madrid",
+        "league": "La Liga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q311872",
+        "name": "Philippe Coutinho",
+        "birthDate": "1992-06-12",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Santos",
+        "league": "Brasileirão",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q313316",
+        "name": "Romelu Lukaku",
+        "birthDate": "1993-05-13",
+        "nation": {
+            "code": "BEL",
+            "name": "Belgium",
+            "confederation": "UEFA"
+        },
+        "club": "Fenerbahçe",
+        "league": "Süper Lig",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q357984",
+        "name": "Kevin De Bruyne",
+        "birthDate": "1991-06-28",
+        "nation": {
+            "code": "BEL",
+            "name": "Belgium",
+            "confederation": "UEFA"
+        },
+        "club": "Napoli",
+        "league": "Serie A",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q439722",
+        "name": "Son Heung-min",
+        "birthDate": "1992-07-08",
+        "nation": {
+            "code": "KOR",
+            "name": "South Korea",
+            "confederation": "AFC"
+        },
+        "club": "Los Angeles FC",
+        "league": "MLS",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q455462",
+        "name": "Antoine Griezmann",
+        "birthDate": "1991-03-21",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Orlando City",
+        "league": "MLS",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q483837",
+        "name": "Luka Modrić",
+        "birthDate": "1985-09-09",
+        "nation": {
+            "code": "CRO",
+            "name": "Croatia",
+            "confederation": "UEFA"
+        },
+        "club": "AC Milan",
+        "league": "Serie A",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q514427",
+        "name": "Granit Xhaka",
+        "birthDate": "1992-09-27",
+        "nation": {
+            "code": "SUI",
+            "name": "Switzerland",
+            "confederation": "UEFA"
+        },
+        "club": "Sunderland",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q520721",
+        "name": "Leon Goretzka",
+        "birthDate": "1995-02-06",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "Aston Villa",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q616664",
+        "name": "Casemiro",
+        "birthDate": "1992-02-23",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Inter Miami",
+        "league": "MLS",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q641425",
+        "name": "Fabinho",
+        "birthDate": "1993-10-23",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Trabzonspor",
+        "league": "Süper Lig",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q667596",
+        "name": "Yann Sommer",
+        "birthDate": "1988-12-17",
+        "nation": {
+            "code": "SUI",
+            "name": "Switzerland",
+            "confederation": "UEFA"
+        },
+        "club": "Club Brugge",
+        "league": "Belgian Pro League",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q701297",
+        "name": "Mateo Kovačić",
+        "birthDate": "1994-05-06",
+        "nation": {
+            "code": "CRO",
+            "name": "Croatia",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester City",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q763465",
+        "name": "Hakan Çalhanoğlu",
+        "birthDate": "1994-02-08",
+        "nation": {
+            "code": "TUR",
+            "name": "Türkiye",
+            "confederation": "UEFA"
+        },
+        "club": "Inter Milan",
+        "league": "Serie A",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q921324",
+        "name": "Álex Grimaldo",
+        "birthDate": "1995-09-20",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Atlético Madrid",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q969725",
+        "name": "Harry Kane",
+        "birthDate": "1993-07-28",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Bayern Munich",
+        "league": "Bundesliga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q1354960",
+        "name": "Mohamed Salah",
+        "birthDate": "1992-06-15",
+        "nation": {
+            "code": "EGY",
+            "name": "Egypt",
+            "confederation": "CAF"
+        },
+        "club": "Trabzonspor",
+        "league": "Süper Lig",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q1755683",
+        "name": "Nathan Aké",
+        "birthDate": "1995-02-18",
+        "nation": {
+            "code": "NED",
+            "name": "Netherlands",
+            "confederation": "UEFA"
+        },
+        "club": "Fenerbahçe",
+        "league": "Süper Lig",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q2025900",
+        "name": "John Stones",
+        "birthDate": "1994-05-28",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Inter Milan",
+        "league": "Serie A",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q3192187",
+        "name": "Kalidou Koulibaly",
+        "birthDate": "1991-06-20",
+        "nation": {
+            "code": "SEN",
+            "name": "Senegal",
+            "confederation": "CAF"
+        },
+        "club": "Al-Hilal",
+        "league": "Saudi Pro League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q3195361",
+        "name": "Kepa Arrizabalaga",
+        "birthDate": "1994-10-03",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q3275904",
+        "name": "Emiliano Martínez",
+        "birthDate": "1992-09-02",
+        "nation": {
+            "code": "ARG",
+            "name": "Argentina",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Chelsea",
+        "league": "Premier League",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q3529022",
+        "name": "Timo Werner",
+        "birthDate": "1996-03-06",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "San Jose Earthquakes",
+        "league": "MLS",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q3571952",
+        "name": "Yassine Bounou",
+        "birthDate": "1991-04-05",
+        "nation": {
+            "code": "MAR",
+            "name": "Morocco",
+            "confederation": "CAF"
+        },
+        "club": "Al-Hilal",
+        "league": "Saudi Pro League",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q3855340",
+        "name": "Aymeric Laporte",
+        "birthDate": "1994-05-27",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Athletic Bilbao",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q3945419",
+        "name": "Salem Al-Dawsari",
+        "birthDate": "1991-08-19",
+        "nation": {
+            "code": "KSA",
+            "name": "Saudi Arabia",
+            "confederation": "AFC"
+        },
+        "club": "Al-Hilal",
+        "league": "Saudi Pro League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q4979316",
+        "name": "Bruno Fernandes",
+        "birthDate": "1994-09-08",
+        "nation": {
+            "code": "POR",
+            "name": "Portugal",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester United",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q6110670",
+        "name": "Rodrigo De Paul",
+        "birthDate": "1994-05-24",
+        "nation": {
+            "code": "ARG",
+            "name": "Argentina",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Inter Miami",
+        "league": "MLS",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q6298063",
+        "name": "João Cancelo",
+        "birthDate": "1994-05-27",
+        "nation": {
+            "code": "POR",
+            "name": "Portugal",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q6413296",
+        "name": "Kingsley Coman",
+        "birthDate": "1996-06-13",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Al-Nassr",
+        "league": "Saudi Pro League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q6509762",
+        "name": "Leandro Trossard",
+        "birthDate": "1994-12-04",
+        "nation": {
+            "code": "BEL",
+            "name": "Belgium",
+            "confederation": "UEFA"
+        },
+        "club": "Beşiktaş",
+        "league": "Süper Lig",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q11059683",
+        "name": "Pierre-Emile Højbjerg",
+        "birthDate": "1995-08-05",
+        "nation": {
+            "code": "DEN",
+            "name": "Denmark",
+            "confederation": "UEFA"
+        },
+        "club": "Marseille",
+        "league": "Ligue 1",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q13014035",
+        "name": "Jordan Pickford",
+        "birthDate": "1994-03-07",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Everton",
+        "league": "Premier League",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q13578003",
+        "name": "Giorgian de Arrascaeta",
+        "birthDate": "1994-06-01",
+        "nation": {
+            "code": "URU",
+            "name": "Uruguay",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Flamengo",
+        "league": "Brasileirão",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q13634114",
+        "name": "José María Giménez",
+        "birthDate": "1995-01-20",
+        "nation": {
+            "code": "URU",
+            "name": "Uruguay",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Deportivo La Coruña",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q13865408",
+        "name": "Joshua Kimmich",
+        "birthDate": "1995-02-08",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "Bayern Munich",
+        "league": "Bundesliga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q14327453",
+        "name": "Youri Tielemans",
+        "birthDate": "1997-05-07",
+        "nation": {
+            "code": "BEL",
+            "name": "Belgium",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester United",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q14640027",
+        "name": "Jonathan Tah",
+        "birthDate": "1996-02-11",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "Bayern Munich",
+        "league": "Bundesliga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q14831282",
+        "name": "Giovanni Di Lorenzo",
+        "birthDate": "1993-08-04",
+        "nation": {
+            "code": "ITA",
+            "name": "Italy",
+            "confederation": "UEFA"
+        },
+        "club": "Napoli",
+        "league": "Serie A",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q15521306",
+        "name": "Bernardo Silva",
+        "birthDate": "1994-08-10",
+        "nation": {
+            "code": "POR",
+            "name": "Portugal",
+            "confederation": "UEFA"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q15673000",
+        "name": "Sergej Milinković-Savić",
+        "birthDate": "1995-02-27",
+        "nation": {
+            "code": "SRB",
+            "name": "Serbia",
+            "confederation": "UEFA"
+        },
+        "club": "Al-Hilal",
+        "league": "Saudi Pro League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q15915040",
+        "name": "Andy Robertson",
+        "birthDate": "1994-03-11",
+        "nation": {
+            "code": "SCO",
+            "name": "Scotland",
+            "confederation": "UEFA"
+        },
+        "club": "Tottenham",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q16056053",
+        "name": "Jack Grealish",
+        "birthDate": "1995-09-10",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Everton",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q16063229",
+        "name": "Andreas Christensen",
+        "birthDate": "1996-04-10",
+        "nation": {
+            "code": "DEN",
+            "name": "Denmark",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q16148978",
+        "name": "Marco Asensio",
+        "birthDate": "1996-01-21",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Fenerbahçe",
+        "league": "Süper Lig",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q16174734",
+        "name": "Lee Kang-in",
+        "birthDate": "2001-02-19",
+        "nation": {
+            "code": "KOR",
+            "name": "South Korea",
+            "confederation": "AFC"
+        },
+        "club": "Atlético Madrid",
+        "league": "La Liga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q16499882",
+        "name": "Leroy Sané",
+        "birthDate": "1996-01-11",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "Galatasaray",
+        "league": "Süper Lig",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q16665941",
+        "name": "N'Golo Kanté",
+        "birthDate": "1991-03-29",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Fenerbahçe",
+        "league": "Süper Lig",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q16902219",
+        "name": "Martin Ødegaard",
+        "birthDate": "1998-12-17",
+        "nation": {
+            "code": "NOR",
+            "name": "Norway",
+            "confederation": "UEFA"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q16911979",
+        "name": "Ollie Watkins",
+        "birthDate": "1995-12-30",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Al-Hilal",
+        "league": "Saudi Pro League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q17074511",
+        "name": "Ederson",
+        "birthDate": "1993-08-17",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Fenerbahçe",
+        "league": "Süper Lig",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q17274709",
+        "name": "Mike Maignan",
+        "birthDate": "1995-07-03",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "AC Milan",
+        "league": "Serie A",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q17517177",
+        "name": "James Maddison",
+        "birthDate": "1996-11-23",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Tottenham",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q17612631",
+        "name": "Mikel Merino",
+        "birthDate": "1996-06-22",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q18237361",
+        "name": "Alisson Becker",
+        "birthDate": "1992-10-02",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Liverpool",
+        "league": "Premier League",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q18608497",
+        "name": "Iñaki Williams",
+        "birthDate": "1994-06-15",
+        "nation": {
+            "code": "GHA",
+            "name": "Ghana",
+            "confederation": "CAF"
+        },
+        "club": "Athletic Bilbao",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q18637429",
+        "name": "Serhou Guirassy",
+        "birthDate": "1996-03-12",
+        "nation": {
+            "code": "GUI",
+            "name": "Guinea",
+            "confederation": "CAF"
+        },
+        "club": "Borussia Dortmund",
+        "league": "Bundesliga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q18637930",
+        "name": "Fabián Ruiz",
+        "birthDate": "1996-04-03",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Paris Saint-Germain",
+        "league": "Ligue 1",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q18924954",
+        "name": "Lucas Hernandez",
+        "birthDate": "1996-02-14",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Paris Saint-Germain",
+        "league": "Ligue 1",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q19116103",
+        "name": "André Onana",
+        "birthDate": "1996-04-02",
+        "nation": {
+            "code": "CMR",
+            "name": "Cameroon",
+            "confederation": "CAF"
+        },
+        "club": "Trabzonspor",
+        "league": "Süper Lig",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q19509544",
+        "name": "Federico Valverde",
+        "birthDate": "1998-07-22",
+        "nation": {
+            "code": "URU",
+            "name": "Uruguay",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q19560313",
+        "name": "Dani Olmo",
+        "birthDate": "1998-05-07",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q19599124",
+        "name": "Benjamin Pavard",
+        "birthDate": "1996-03-28",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Inter Milan",
+        "league": "Serie A",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q19665907",
+        "name": "David Raya",
+        "birthDate": "1995-09-15",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q19708656",
+        "name": "Gabriel Jesus",
+        "birthDate": "1997-04-03",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q19882816",
+        "name": "Denzel Dumfries",
+        "birthDate": "1996-04-18",
+        "nation": {
+            "code": "NED",
+            "name": "Netherlands",
+            "confederation": "UEFA"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q19898898",
+        "name": "Frenkie de Jong",
+        "birthDate": "1997-05-12",
+        "nation": {
+            "code": "NED",
+            "name": "Netherlands",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q19903718",
+        "name": "Marcus Thuram",
+        "birthDate": "1997-08-06",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Inter Milan",
+        "league": "Serie A",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q19938984",
+        "name": "Manuel Akanji",
+        "birthDate": "1995-07-19",
+        "nation": {
+            "code": "SUI",
+            "name": "Switzerland",
+            "confederation": "UEFA"
+        },
+        "club": "Inter Milan",
+        "league": "Serie A",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q20090225",
+        "name": "Nicolò Barella",
+        "birthDate": "1997-02-07",
+        "nation": {
+            "code": "ITA",
+            "name": "Italy",
+            "confederation": "UEFA"
+        },
+        "club": "Inter Milan",
+        "league": "Serie A",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q20204829",
+        "name": "Federico Dimarco",
+        "birthDate": "1997-11-10",
+        "nation": {
+            "code": "ITA",
+            "name": "Italy",
+            "confederation": "UEFA"
+        },
+        "club": "Inter Milan",
+        "league": "Serie A",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q20723878",
+        "name": "Dayot Upamecano",
+        "birthDate": "1998-10-27",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Bayern Munich",
+        "league": "Bundesliga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q20830808",
+        "name": "Gianluigi Donnarumma",
+        "birthDate": "1999-02-25",
+        "nation": {
+            "code": "ITA",
+            "name": "Italy",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester City",
+        "league": "Premier League",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q20851003",
+        "name": "Ousmane Dembélé",
+        "birthDate": "1997-05-15",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Paris Saint-Germain",
+        "league": "Ligue 1",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q20994118",
+        "name": "Rodri",
+        "birthDate": "1996-06-22",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q21195147",
+        "name": "Mikel Oyarzabal",
+        "birthDate": "1997-04-21",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Real Sociedad",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q21484126",
+        "name": "Lautaro Martínez",
+        "birthDate": "1997-08-22",
+        "nation": {
+            "code": "ARG",
+            "name": "Argentina",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Inter Milan",
+        "league": "Serie A",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q21484766",
+        "name": "Ademola Lookman",
+        "birthDate": "1997-10-20",
+        "nation": {
+            "code": "NGA",
+            "name": "Nigeria",
+            "confederation": "CAF"
+        },
+        "club": "Atlético Madrid",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q21621168",
+        "name": "Rúben Dias",
+        "birthDate": "1997-05-14",
+        "nation": {
+            "code": "POR",
+            "name": "Portugal",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester City",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q21621995",
+        "name": "Kylian Mbappé",
+        "birthDate": "1998-12-20",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q21693199",
+        "name": "Christopher Nkunku",
+        "birthDate": "1997-11-14",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "RB Leipzig",
+        "league": "Bundesliga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q22082505",
+        "name": "Marc Cucurella",
+        "birthDate": "1998-07-22",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q22279773",
+        "name": "Christian Pulisic",
+        "birthDate": "1998-09-18",
+        "nation": {
+            "code": "USA",
+            "name": "United States",
+            "confederation": "CONCACAF"
+        },
+        "club": "AC Milan",
+        "league": "Serie A",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q22951255",
+        "name": "Marcus Rashford",
+        "birthDate": "1997-10-31",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester United",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q23540953",
+        "name": "Alphonso Davies",
+        "birthDate": "2000-11-02",
+        "nation": {
+            "code": "CAN",
+            "name": "Canada",
+            "confederation": "CONCACAF"
+        },
+        "club": "Bayern Munich",
+        "league": "Bundesliga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q23703372",
+        "name": "Theo Hernandez",
+        "birthDate": "1997-10-06",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Al-Hilal",
+        "league": "Saudi Pro League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q23759917",
+        "name": "Alexander Isak",
+        "birthDate": "1999-09-21",
+        "nation": {
+            "code": "SWE",
+            "name": "Sweden",
+            "confederation": "UEFA"
+        },
+        "club": "Liverpool",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q23762815",
+        "name": "Dušan Vlahović",
+        "birthDate": "2000-01-28",
+        "nation": {
+            "code": "SRB",
+            "name": "Serbia",
+            "confederation": "UEFA"
+        },
+        "club": "Beşiktaş",
+        "league": "Süper Lig",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q23899393",
+        "name": "Manuel Locatelli",
+        "birthDate": "1998-01-08",
+        "nation": {
+            "code": "ITA",
+            "name": "Italy",
+            "confederation": "UEFA"
+        },
+        "club": "Juventus",
+        "league": "Serie A",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q23908113",
+        "name": "Unai Simón",
+        "birthDate": "1997-06-11",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Athletic Bilbao",
+        "league": "La Liga",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q25175970",
+        "name": "Gabriel Magalhães",
+        "birthDate": "1997-12-19",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q25253293",
+        "name": "Victor Osimhen",
+        "birthDate": "1998-12-29",
+        "nation": {
+            "code": "NGA",
+            "name": "Nigeria",
+            "confederation": "CAF"
+        },
+        "club": "Galatasaray",
+        "league": "Süper Lig",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q26255506",
+        "name": "Diogo Dalot",
+        "birthDate": "1999-03-18",
+        "nation": {
+            "code": "POR",
+            "name": "Portugal",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester United",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q26255578",
+        "name": "Diogo Costa",
+        "birthDate": "1999-09-19",
+        "nation": {
+            "code": "POR",
+            "name": "Portugal",
+            "confederation": "UEFA"
+        },
+        "club": "Porto",
+        "league": "Primeira Liga",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q26259982",
+        "name": "Matthijs de Ligt",
+        "birthDate": "1999-08-12",
+        "nation": {
+            "code": "NED",
+            "name": "Netherlands",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester United",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q26932598",
+        "name": "Achraf Hakimi",
+        "birthDate": "1998-11-04",
+        "nation": {
+            "code": "MAR",
+            "name": "Morocco",
+            "confederation": "CAF"
+        },
+        "club": "Paris Saint-Germain",
+        "league": "Ligue 1",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q26973015",
+        "name": "Brahim Díaz",
+        "birthDate": "1999-08-03",
+        "nation": {
+            "code": "MAR",
+            "name": "Morocco",
+            "confederation": "CAF"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q27049064",
+        "name": "João Félix",
+        "birthDate": "1999-11-10",
+        "nation": {
+            "code": "POR",
+            "name": "Portugal",
+            "confederation": "UEFA"
+        },
+        "club": "Al-Nassr",
+        "league": "Saudi Pro League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q27067753",
+        "name": "Takefusa Kubo",
+        "birthDate": "2001-06-04",
+        "nation": {
+            "code": "JPN",
+            "name": "Japan",
+            "confederation": "AFC"
+        },
+        "club": "Real Sociedad",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q27310755",
+        "name": "Kai Havertz",
+        "birthDate": "1999-06-11",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q27569376",
+        "name": "Trent Alexander-Arnold",
+        "birthDate": "1998-10-07",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q27736107",
+        "name": "Édouard Mendy",
+        "birthDate": "1992-03-01",
+        "nation": {
+            "code": "SEN",
+            "name": "Senegal",
+            "confederation": "CAF"
+        },
+        "club": "Al-Ahli",
+        "league": "Saudi Pro League",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q27889974",
+        "name": "Moise Kean",
+        "birthDate": "2000-02-28",
+        "nation": {
+            "code": "ITA",
+            "name": "Italy",
+            "confederation": "UEFA"
+        },
+        "club": "Como",
+        "league": "Serie A",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q28058687",
+        "name": "Cristian Romero",
+        "birthDate": "1998-04-27",
+        "nation": {
+            "code": "ARG",
+            "name": "Argentina",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Atlético Madrid",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q28065104",
+        "name": "Omar Marmoush",
+        "birthDate": "1999-02-07",
+        "nation": {
+            "code": "EGY",
+            "name": "Egypt",
+            "confederation": "CAF"
+        },
+        "club": "Tottenham",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q28445512",
+        "name": "Eberechi Eze",
+        "birthDate": "1998-06-29",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q28531111",
+        "name": "Luis Díaz",
+        "birthDate": "1997-01-13",
+        "nation": {
+            "code": "COL",
+            "name": "Colombia",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Bayern Munich",
+        "league": "Bundesliga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q28561068",
+        "name": "Alessandro Bastoni",
+        "birthDate": "1999-04-13",
+        "nation": {
+            "code": "ITA",
+            "name": "Italy",
+            "confederation": "UEFA"
+        },
+        "club": "Inter Milan",
+        "league": "Serie A",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q28699707",
+        "name": "Kim Min-jae",
+        "birthDate": "1996-11-15",
+        "nation": {
+            "code": "KOR",
+            "name": "South Korea",
+            "confederation": "AFC"
+        },
+        "club": "Bayern Munich",
+        "league": "Bundesliga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q28801927",
+        "name": "Cody Gakpo",
+        "birthDate": "1999-05-07",
+        "nation": {
+            "code": "NED",
+            "name": "Netherlands",
+            "confederation": "UEFA"
+        },
+        "club": "Liverpool",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q28861547",
+        "name": "Raphinha",
+        "birthDate": "1996-12-14",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q28967995",
+        "name": "Erling Haaland",
+        "birthDate": "2000-07-21",
+        "nation": {
+            "code": "NOR",
+            "name": "Norway",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester City",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q28973866",
+        "name": "Vinícius Júnior",
+        "birthDate": "2000-07-12",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q29624459",
+        "name": "Scott McTominay",
+        "birthDate": "1996-12-08",
+        "nation": {
+            "code": "SCO",
+            "name": "Scotland",
+            "confederation": "UEFA"
+        },
+        "club": "Napoli",
+        "league": "Serie A",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q29950055",
+        "name": "Éder Militão",
+        "birthDate": "1998-01-18",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q30007142",
+        "name": "Declan Rice",
+        "birthDate": "1999-01-14",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q30055335",
+        "name": "Rafael Leão",
+        "birthDate": "1999-06-10",
+        "nation": {
+            "code": "POR",
+            "name": "Portugal",
+            "confederation": "UEFA"
+        },
+        "club": "Galatasaray",
+        "league": "Süper Lig",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q30089624",
+        "name": "Lucas Paquetá",
+        "birthDate": "1997-08-27",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Flamengo",
+        "league": "Brasileirão",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q30134278",
+        "name": "Dominik Szoboszlai",
+        "birthDate": "2000-10-25",
+        "nation": {
+            "code": "HUN",
+            "name": "Hungary",
+            "confederation": "UEFA"
+        },
+        "club": "Liverpool",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q30301454",
+        "name": "Ibrahima Konaté",
+        "birthDate": "1999-05-25",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q30729096",
+        "name": "Phil Foden",
+        "birthDate": "2000-05-28",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester City",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q30881092",
+        "name": "Lisandro Martínez",
+        "birthDate": "1998-01-18",
+        "nation": {
+            "code": "ARG",
+            "name": "Argentina",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Manchester United",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q33297140",
+        "name": "Alexis Mac Allister",
+        "birthDate": "1998-12-24",
+        "nation": {
+            "code": "ARG",
+            "name": "Argentina",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Liverpool",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q35831063",
+        "name": "Matheus Cunha",
+        "birthDate": "1999-05-27",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Manchester United",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q36184031",
+        "name": "Gregor Kobel",
+        "birthDate": "1997-12-06",
+        "nation": {
+            "code": "SUI",
+            "name": "Switzerland",
+            "confederation": "UEFA"
+        },
+        "club": "Borussia Dortmund",
+        "league": "Bundesliga",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q38000669",
+        "name": "Mason Mount",
+        "birthDate": "1999-01-10",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester United",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q38693097",
+        "name": "Bremer",
+        "birthDate": "1997-03-18",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Juventus",
+        "league": "Serie A",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q39076401",
+        "name": "Reece James",
+        "birthDate": "1999-12-08",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Chelsea",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q39500352",
+        "name": "Tijjani Reijnders",
+        "birthDate": "1998-07-29",
+        "nation": {
+            "code": "NED",
+            "name": "Netherlands",
+            "confederation": "UEFA"
+        },
+        "club": "Al-Qadsiah",
+        "league": "Saudi Pro League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q42728914",
+        "name": "Rodrygo",
+        "birthDate": "2001-01-09",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q43402334",
+        "name": "Sandro Tonali",
+        "birthDate": "2000-05-08",
+        "nation": {
+            "code": "ITA",
+            "name": "Italy",
+            "confederation": "UEFA"
+        },
+        "club": "Tottenham",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q44080929",
+        "name": "Pedro Porro",
+        "birthDate": "1999-09-13",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Tottenham",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q44297797",
+        "name": "Ferran Torres",
+        "birthDate": "2000-02-29",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Paris Saint-Germain",
+        "league": "Ligue 1",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q44395063",
+        "name": "Kaoru Mitoma",
+        "birthDate": "1997-05-20",
+        "nation": {
+            "code": "JPN",
+            "name": "Japan",
+            "confederation": "AFC"
+        },
+        "club": "Brighton",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q44737396",
+        "name": "Marc Guéhi",
+        "birthDate": "2000-07-13",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester City",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q45179405",
+        "name": "Anthony Gordon",
+        "birthDate": "2001-02-24",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q46372260",
+        "name": "Darwin Núñez",
+        "birthDate": "1999-06-24",
+        "nation": {
+            "code": "URU",
+            "name": "Uruguay",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Al-Diriyah",
+        "league": "Saudi Pro League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q47002491",
+        "name": "Mateo Retegui",
+        "birthDate": "1999-04-29",
+        "nation": {
+            "code": "ITA",
+            "name": "Italy",
+            "confederation": "UEFA"
+        },
+        "club": "Al-Qadsiah",
+        "league": "Saudi Pro League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q47075606",
+        "name": "Viktor Gyökeres",
+        "birthDate": "1998-06-04",
+        "nation": {
+            "code": "SWE",
+            "name": "Sweden",
+            "confederation": "UEFA"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q47170176",
+        "name": "Jules Koundé",
+        "birthDate": "1998-11-12",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q49561427",
+        "name": "Bryan Mbeumo",
+        "birthDate": "1999-08-07",
+        "nation": {
+            "code": "CMR",
+            "name": "Cameroon",
+            "confederation": "CAF"
+        },
+        "club": "Manchester United",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q52990659",
+        "name": "Antoine Semenyo",
+        "birthDate": "2000-01-07",
+        "nation": {
+            "code": "GHA",
+            "name": "Ghana",
+            "confederation": "CAF"
+        },
+        "club": "Manchester City",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q53952196",
+        "name": "Jurriën Timber",
+        "birthDate": "2001-06-17",
+        "nation": {
+            "code": "NED",
+            "name": "Netherlands",
+            "confederation": "UEFA"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q56085180",
+        "name": "Jonathan David",
+        "birthDate": "2000-01-14",
+        "nation": {
+            "code": "CAN",
+            "name": "Canada",
+            "confederation": "CONCACAF"
+        },
+        "club": "Atlético Madrid",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q56257870",
+        "name": "Ryan Gravenberch",
+        "birthDate": "2002-05-16",
+        "nation": {
+            "code": "NED",
+            "name": "Netherlands",
+            "confederation": "UEFA"
+        },
+        "club": "Liverpool",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q56332606",
+        "name": "Ronald Araújo",
+        "birthDate": "1999-03-07",
+        "nation": {
+            "code": "URU",
+            "name": "Uruguay",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Liverpool",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q56868118",
+        "name": "William Saliba",
+        "birthDate": "2001-03-24",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q56877051",
+        "name": "Mohammed Kudus",
+        "birthDate": "2000-08-02",
+        "nation": {
+            "code": "GHA",
+            "name": "Ghana",
+            "confederation": "CAF"
+        },
+        "club": "Tottenham",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q58323172",
+        "name": "Bruno Guimarães",
+        "birthDate": "1997-11-16",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q59205608",
+        "name": "Antony",
+        "birthDate": "2000-02-24",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Real Betis",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q59209505",
+        "name": "Jérémy Doku",
+        "birthDate": "2002-05-27",
+        "nation": {
+            "code": "BEL",
+            "name": "Belgium",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester City",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q59306386",
+        "name": "Bukayo Saka",
+        "birthDate": "2001-09-05",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q59381180",
+        "name": "Julián Alvarez",
+        "birthDate": "2000-01-31",
+        "nation": {
+            "code": "ARG",
+            "name": "Argentina",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Atlético Madrid",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q59655998",
+        "name": "Randal Kolo Muani",
+        "birthDate": "1998-12-05",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Juventus",
+        "league": "Serie A",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q59938996",
+        "name": "Eric García",
+        "birthDate": "2001-01-09",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q60621615",
+        "name": "Gonçalo Ramos",
+        "birthDate": "2001-06-20",
+        "nation": {
+            "code": "POR",
+            "name": "Portugal",
+            "confederation": "UEFA"
+        },
+        "club": "AC Milan",
+        "league": "Serie A",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q61460651",
+        "name": "Gabriel Martinelli",
+        "birthDate": "2001-06-18",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Al-Hilal",
+        "league": "Saudi Pro League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q61598452",
+        "name": "Morgan Rogers",
+        "birthDate": "2002-07-26",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Chelsea",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q61780902",
+        "name": "Khvicha Kvaratskhelia",
+        "birthDate": "2001-02-12",
+        "nation": {
+            "code": "GEO",
+            "name": "Georgia",
+            "confederation": "UEFA"
+        },
+        "club": "Paris Saint-Germain",
+        "league": "Ligue 1",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q62015814",
+        "name": "Nico Schlotterbeck",
+        "birthDate": "1999-12-01",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "Borussia Dortmund",
+        "league": "Bundesliga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q62050484",
+        "name": "Michael Olise",
+        "birthDate": "2001-12-12",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Bayern Munich",
+        "league": "Bundesliga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q62960177",
+        "name": "Eduardo Camavinga",
+        "birthDate": "2002-11-10",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q63384759",
+        "name": "Martín Zubimendi",
+        "birthDate": "1999-02-02",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q64005114",
+        "name": "João Pedro",
+        "birthDate": "2001-09-26",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Chelsea",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q64736321",
+        "name": "Rayan Cherki",
+        "birthDate": "2003-08-17",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester City",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q65925174",
+        "name": "Xavi Simons",
+        "birthDate": "2003-04-21",
+        "nation": {
+            "code": "NED",
+            "name": "Netherlands",
+            "confederation": "UEFA"
+        },
+        "club": "Tottenham",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q65950315",
+        "name": "Benjamin Šeško",
+        "birthDate": "2003-05-31",
+        "nation": {
+            "code": "SVN",
+            "name": "Slovenia",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester United",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q66241169",
+        "name": "Jude Bellingham",
+        "birthDate": "2003-06-29",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q66467324",
+        "name": "Rasmus Højlund",
+        "birthDate": "2003-02-04",
+        "nation": {
+            "code": "DEN",
+            "name": "Denmark",
+            "confederation": "UEFA"
+        },
+        "club": "Napoli",
+        "league": "Serie A",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q66606355",
+        "name": "Pedri",
+        "birthDate": "2002-11-25",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q66801705",
+        "name": "Noni Madueke",
+        "birthDate": "2002-03-10",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q66818509",
+        "name": "Vitinha",
+        "birthDate": "2000-02-13",
+        "nation": {
+            "code": "POR",
+            "name": "Portugal",
+            "confederation": "UEFA"
+        },
+        "club": "Paris Saint-Germain",
+        "league": "Ligue 1",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q67198835",
+        "name": "Jeremie Frimpong",
+        "birthDate": "2000-12-10",
+        "nation": {
+            "code": "NED",
+            "name": "Netherlands",
+            "confederation": "UEFA"
+        },
+        "club": "Liverpool",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q69812902",
+        "name": "Micky van de Ven",
+        "birthDate": "2001-04-19",
+        "nation": {
+            "code": "NED",
+            "name": "Netherlands",
+            "confederation": "UEFA"
+        },
+        "club": "Tottenham",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q73400656",
+        "name": "Joško Gvardiol",
+        "birthDate": "2002-01-23",
+        "nation": {
+            "code": "CRO",
+            "name": "Croatia",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester City",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q84158344",
+        "name": "Nick Woltemade",
+        "birthDate": "2002-02-14",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "Juventus",
+        "league": "Serie A",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q87715532",
+        "name": "Moisés Caicedo",
+        "birthDate": "2001-11-02",
+        "nation": {
+            "code": "ECU",
+            "name": "Ecuador",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Chelsea",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q87767569",
+        "name": "Willian Pacho",
+        "birthDate": "2001-10-16",
+        "nation": {
+            "code": "ECU",
+            "name": "Ecuador",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Paris Saint-Germain",
+        "league": "Ligue 1",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q94699949",
+        "name": "Florian Wirtz",
+        "birthDate": "2003-05-03",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "Liverpool",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q96072055",
+        "name": "Jamal Musiala",
+        "birthDate": "2003-02-26",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "Bayern Munich",
+        "league": "Bundesliga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q96105248",
+        "name": "Enzo Fernández",
+        "birthDate": "2001-01-17",
+        "nation": {
+            "code": "ARG",
+            "name": "Argentina",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Manchester City",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q96396963",
+        "name": "Nuno Mendes",
+        "birthDate": "2002-06-19",
+        "nation": {
+            "code": "POR",
+            "name": "Portugal",
+            "confederation": "UEFA"
+        },
+        "club": "Paris Saint-Germain",
+        "league": "Ligue 1",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q97999586",
+        "name": "Riccardo Calafiori",
+        "birthDate": "2002-05-19",
+        "nation": {
+            "code": "ITA",
+            "name": "Italy",
+            "confederation": "UEFA"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q98100512",
+        "name": "Senne Lammens",
+        "birthDate": "2002-07-07",
+        "nation": {
+            "code": "BEL",
+            "name": "Belgium",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester United",
+        "league": "Premier League",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q99529077",
+        "name": "Giorgi Mamardashvili",
+        "birthDate": "2000-09-29",
+        "nation": {
+            "code": "GEO",
+            "name": "Georgia",
+            "confederation": "UEFA"
+        },
+        "club": "Liverpool",
+        "league": "Premier League",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q99670930",
+        "name": "Bradley Barcola",
+        "birthDate": "2002-09-02",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Liverpool",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q99760796",
+        "name": "Cole Palmer",
+        "birthDate": "2002-05-06",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Chelsea",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q100602910",
+        "name": "Hugo Ekitike",
+        "birthDate": "2002-06-20",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Liverpool",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q101053044",
+        "name": "Piero Hincapié",
+        "birthDate": "2002-01-09",
+        "nation": {
+            "code": "ECU",
+            "name": "Ecuador",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Arsenal",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q104414736",
+        "name": "Nico Williams",
+        "birthDate": "2002-07-12",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Athletic Bilbao",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q104762954",
+        "name": "Elliot Anderson",
+        "birthDate": "2002-11-06",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester City",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q105681392",
+        "name": "Alejandro Balde",
+        "birthDate": "2003-10-18",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q108111889",
+        "name": "Gavi",
+        "birthDate": "2004-08-05",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q108159340",
+        "name": "Arda Güler",
+        "birthDate": "2005-02-25",
+        "nation": {
+            "code": "TUR",
+            "name": "Türkiye",
+            "confederation": "UEFA"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q110258306",
+        "name": "Joan Garcia",
+        "birthDate": "2001-05-04",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "GK",
+        "active": true
+    },
+    {
+        "id": "Q110644260",
+        "name": "Endrick",
+        "birthDate": "2006-07-21",
+        "nation": {
+            "code": "BRA",
+            "name": "Brazil",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q110874376",
+        "name": "Milos Kerkez",
+        "birthDate": "2003-11-07",
+        "nation": {
+            "code": "HUN",
+            "name": "Hungary",
+            "confederation": "UEFA"
+        },
+        "club": "Liverpool",
+        "league": "Premier League",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q111280241",
+        "name": "Warren Zaïre-Emery",
+        "birthDate": "2006-03-08",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Paris Saint-Germain",
+        "league": "Ligue 1",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q111336539",
+        "name": "Nico Paz",
+        "birthDate": "2004-09-08",
+        "nation": {
+            "code": "ARG",
+            "name": "Argentina",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Como",
+        "league": "Serie A",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q111366053",
+        "name": "Alejandro Garnacho",
+        "birthDate": "2004-07-01",
+        "nation": {
+            "code": "ARG",
+            "name": "Argentina",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Aston Villa",
+        "league": "Premier League",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q111672750",
+        "name": "Giuliano Simeone",
+        "birthDate": "2002-12-18",
+        "nation": {
+            "code": "ARG",
+            "name": "Argentina",
+            "confederation": "CONMEBOL"
+        },
+        "club": "Atlético Madrid",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q112170256",
+        "name": "Désiré Doué",
+        "birthDate": "2005-06-03",
+        "nation": {
+            "code": "FRA",
+            "name": "France",
+            "confederation": "UEFA"
+        },
+        "club": "Paris Saint-Germain",
+        "league": "Ligue 1",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q112184628",
+        "name": "Dean Huijsen",
+        "birthDate": "2005-04-14",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Real Madrid",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q113184832",
+        "name": "Kenan Yıldız",
+        "birthDate": "2005-05-04",
+        "nation": {
+            "code": "TUR",
+            "name": "Türkiye",
+            "confederation": "UEFA"
+        },
+        "club": "Juventus",
+        "league": "Serie A",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q113551733",
+        "name": "João Neves",
+        "birthDate": "2004-09-27",
+        "nation": {
+            "code": "POR",
+            "name": "Portugal",
+            "confederation": "UEFA"
+        },
+        "club": "Paris Saint-Germain",
+        "league": "Ligue 1",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q113704154",
+        "name": "Lamine Yamal",
+        "birthDate": "2007-07-13",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "FW",
+        "active": true
+    },
+    {
+        "id": "Q114703020",
+        "name": "Kobbie Mainoo",
+        "birthDate": "2005-04-19",
+        "nation": {
+            "code": "ENG",
+            "name": "England",
+            "confederation": "UEFA"
+        },
+        "club": "Manchester United",
+        "league": "Premier League",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q117312887",
+        "name": "Fermín López",
+        "birthDate": "2003-05-11",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "MF",
+        "active": true
+    },
+    {
+        "id": "Q118473161",
+        "name": "Pau Cubarsí",
+        "birthDate": "2007-01-22",
+        "nation": {
+            "code": "ESP",
+            "name": "Spain",
+            "confederation": "UEFA"
+        },
+        "club": "Barcelona",
+        "league": "La Liga",
+        "position": "DF",
+        "active": true
+    },
+    {
+        "id": "Q121068701",
+        "name": "Aleksandar Pavlović",
+        "birthDate": "2004-05-03",
+        "nation": {
+            "code": "GER",
+            "name": "Germany",
+            "confederation": "UEFA"
+        },
+        "club": "Bayern Munich",
+        "league": "Bundesliga",
+        "position": "MF",
+        "active": true
+    }
 ]

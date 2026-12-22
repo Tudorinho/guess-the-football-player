@@ -1,0 +1,13 @@
+vendor
+public
+dist
+storage
+bootstrap
+docs
+resources/data
+resources/views
+*.md
+composer.*
+package-lock.json
+test-results
+playwright-report

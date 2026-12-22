@@ -16,12 +16,7 @@ export interface CoachTurn {
 }
 
 /** The players who would have produced exactly this feedback, had they been the answer. */
-export function remainingCandidates(
-    candidates: Player[],
-    guess: Player,
-    feedback: Feedback,
-    date: DateKey,
-): Player[] {
+export function remainingCandidates(candidates: Player[], guess: Player, feedback: Feedback, date: DateKey): Player[] {
     const key = feedbackKey(feedback);
 
     return candidates.filter((candidate) => feedbackKey(compare(guess, candidate, date)) === key);
@@ -40,9 +35,7 @@ export function bestGuess(pool: Player[], candidates: Player[], date: DateKey): 
         // Whole numbers, so that equal guesses are exactly equal.
         const score = sumOfSquares(guess, candidates, date);
         const isBetter =
-            best === null ||
-            score < best.score ||
-            (score === best.score && winsTie(guess.id, best.id, possible));
+            best === null || score < best.score || (score === best.score && winsTie(guess.id, best.id, possible));
 
         if (isBetter) {
             best = { id: guess.id, score };

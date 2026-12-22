@@ -5,12 +5,13 @@
     "scripts": {
         "dev": "vite",
         "build": "vite build",
-        "lint": "eslint resources/js scripts e2e",
+        "lint": "eslint resources/js scripts e2e && prettier --check --log-level warn .",
         "typecheck": "tsc --noEmit",
         "test": "vitest run",
         "export": "node scripts/check-no-dev-server.mjs && vite build && php artisan export",
         "serve:export": "node e2e/server.mjs",
-        "balance": "tsx scripts/balance.ts"
+        "balance": "tsx scripts/balance.ts",
+        "format": "prettier --write --log-level warn ."
     },
     "devDependencies": {
         "@axe-core/playwright": "^4.14.1",
@@ -30,6 +31,7 @@
         "globals": "^17.15.1",
         "jsdom": "^29.1.1",
         "laravel-vite-plugin": "^3.1",
+        "prettier": "^3.10.3",
         "tailwindcss": "^4.0.0",
         "tsx": "^4.23.16",
         "typescript": "^6.0.3",
@@ -39,6 +41,8 @@
     },
     "name": "guess-the-player",
     "dependencies": {
+        "@fontsource-variable/familjen-grotesk": "^5.3.1",
+        "@fontsource/dela-gothic-one": "^5.3.1",
         "react": "^19.3.1",
         "react-dom": "^19.3.1"
     }

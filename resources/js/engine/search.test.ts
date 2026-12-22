@@ -37,7 +37,9 @@ describe('searchPlayers', () => {
     });
 
     test('puts names that start with the query first', () => {
-        const names = ['Emerson Royal', 'Harry Emery', 'Emile Smith Rowe'].map((name) => makePlayer({ id: name, name }));
+        const names = ['Emerson Royal', 'Harry Emery', 'Emile Smith Rowe'].map((name) =>
+            makePlayer({ id: name, name }),
+        );
 
         expect(searchPlayers(names, 'em', []).map((player) => player.name)).toEqual([
             'Emerson Royal',

@@ -16,7 +16,7 @@ const answer = players.find(({ id }) => id === answerId) as Player;
 const wrong = players.filter(({ id }) => id !== answerId).slice(0, 6);
 
 /** Every test also checks that nothing fails to load and nothing is fetched from elsewhere. */
-const test = base.extend<{ watched: void }>({
+const test = base.extend<{ watched: undefined }>({
     watched: [
         async ({ page, baseURL }, use) => {
             const problems: string[] = [];
@@ -34,7 +34,7 @@ const test = base.extend<{ watched: void }>({
 
             await page.clock.setFixedTime(new Date(`${today}T12:00:00`));
             await page.goto('./');
-            await use();
+            await use(undefined);
 
             expect(problems).toEqual([]);
         },

@@ -14,7 +14,7 @@ export function MysterySticker({ player, date }: { player: Player | null; date: 
             key={player?.id ?? 'mystery'}
             role="img"
             aria-label={label}
-            className={`@container w-full -rotate-3 rounded-lg bg-white p-[5%] shadow-lg ${player ? 'animate-turn' : ''}`}
+            className={`@container w-full self-start -rotate-3 rounded-lg bg-white p-[5%] shadow-lg ${player ? 'animate-turn' : ''}`}
         >
             <div className="relative grid aspect-4/5 place-items-center overflow-hidden rounded-sm bg-[#2143b8]">
                 <div className="absolute inset-y-0 left-[12%] flex w-[36%] -skew-x-12">

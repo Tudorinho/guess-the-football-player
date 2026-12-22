@@ -1,6 +1,7 @@
-import { useState, type JSX } from 'react';
+import { useEffect, useRef, useState, type JSX } from 'react';
 import { MAX_GUESSES, type Mode } from '../engine/game';
 import type { Player } from '../engine/types';
+import { Announcement } from './Announcement';
 import { CoachReport } from './CoachReport';
 import { Footer } from './Footer';
 import { GuessGrid } from './GuessGrid';
@@ -29,6 +30,22 @@ export function App({ deps }: { deps: GameDeps }): JSX.Element {
     const closeDialog = (): void => setDialog(null);
     const answer = game.pool.find((player) => player.id === game.answerId) as Player;
     const isOver = status !== 'playing';
+    const gameKey = `${game.mode}-${game.date}-${game.answerId}`;
+
+    // The search disappears when a game ends, and the focus with it; move it to the result.
+    const resultHeading = useRef<HTMLHeadingElement>(null);
+    const lastPlaying = useRef<string | null>(null);
+    useEffect(() => {
+        if (isOver && lastPlaying.current === gameKey) resultHeading.current?.focus();
+        lastPlaying.current = isOver ? null : gameKey;
+    }, [gameKey, isOver]);
+
+    // The button that starts a new game disappears too; continue in its search.
+    const [focusSearch, setFocusSearch] = useState(false);
+    const startWith = (start: () => void) => () => {
+        setFocusSearch(true);
+        start();
+    };
 
     return (
         <>
@@ -42,7 +59,10 @@ export function App({ deps }: { deps: GameDeps }): JSX.Element {
                                     key={option}
                                     type="button"
                                     aria-pressed={mode === option}
-                                    onClick={() => setMode(option)}
+                                    onClick={() => {
+                                        setFocusSearch(false);
+                                        setMode(option);
+                                    }}
                                     className="rounded px-3 py-1.5 font-semibold aria-pressed:bg-white aria-pressed:text-[#14204d]"
                                 >
                                     {label}
@@ -84,14 +104,19 @@ export function App({ deps }: { deps: GameDeps }): JSX.Element {
             </header>
 
             <main>
+                <Announcement game={game} />
                 {/* The cover ends 3.5rem early, so the sticker lies across its edge but the white text never does. */}
                 <div className="bg-linear-to-b from-cover from-[calc(100%-3.5rem)] to-transparent to-[calc(100%-3.5rem)]">
                     <section className="mx-auto grid max-w-5xl grid-cols-[6.5rem_1fr] gap-x-5 px-4 pt-6 md:grid-cols-[12rem_1fr] md:gap-x-10">
                         <MysterySticker player={isOver ? answer : null} date={game.date} />
                         <div className="min-w-0 pb-18 text-white md:pt-4">
                             {isOver ? (
-                                <div aria-live="polite">
-                                    <h2 className="font-display text-lg text-balance md:text-3xl">
+                                <div>
+                                    <h2
+                                        ref={resultHeading}
+                                        tabIndex={-1}
+                                        className="font-display text-lg text-balance outline-none md:text-3xl"
+                                    >
                                         {status === 'won'
                                             ? `You found him in ${game.guessIds.length}`
                                             : `It was ${answer.name}`}
@@ -100,18 +125,14 @@ export function App({ deps }: { deps: GameDeps }): JSX.Element {
                                         <p className="mt-2">There is a new player at midnight.</p>
                                     )}
                                     <div className="mt-4 flex flex-wrap items-start gap-3">
-                                        <ShareButton
-                                            key={`${mode}-${game.date}-${answer.id}`}
-                                            game={game}
-                                            className={BUTTON}
-                                        />
+                                        <ShareButton key={gameKey} game={game} className={BUTTON} />
                                         {canStartToday && (
-                                            <button type="button" className={BUTTON} onClick={startToday}>
+                                            <button type="button" className={BUTTON} onClick={startWith(startToday)}>
                                                 Play today&apos;s puzzle
                                             </button>
                                         )}
                                         {mode === 'practice' && (
-                                            <button type="button" className={BUTTON} onClick={newPractice}>
+                                            <button type="button" className={BUTTON} onClick={startWith(newPractice)}>
                                                 Practise with another player
                                             </button>
                                         )}
@@ -123,7 +144,8 @@ export function App({ deps }: { deps: GameDeps }): JSX.Element {
                                         Guess {game.guessIds.length + 1} of {MAX_GUESSES}
                                     </p>
                                     <PlayerSearch
-                                        key={`${mode}-${game.date}-${game.answerId}`}
+                                        key={gameKey}
+                                        autoFocus={focusSearch}
                                         pool={game.pool}
                                         guessedIds={game.guessIds}
                                         onGuess={guess}

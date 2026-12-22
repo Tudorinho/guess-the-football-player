@@ -63,7 +63,7 @@ class RefreshPlayers extends Command
 
         foreach ($players as $player) {
             if ($player->active && ! in_array($player->id, $activeIds, true)) {
-                $this->warn("{$player->name} stays active, because his puzzle is due within two days. Refresh again after that.");
+                $this->warn("{$player->name} stays active, because his puzzle is being played or due within two days. Refresh again after that.");
             }
         }
 

@@ -1,8 +1,8 @@
 import { describe, expect, test } from 'vitest';
 import { emptyStats, recordResult, visibleStreak, type Stats } from './stats';
 
-const win = (stats: Stats, date: string, guesses = 3): Stats => recordResult(stats, { date, won: true, guesses });
-const lose = (stats: Stats, date: string): Stats => recordResult(stats, { date, won: false, guesses: 6 });
+const win = (stats: Stats, date: string, guesses = 3): Stats => recordResult(stats, { date, won: true, guesses }, date);
+const lose = (stats: Stats, date: string): Stats => recordResult(stats, { date, won: false, guesses: 6 }, date);
 
 test('a win is counted under its number of guesses', () => {
     expect(win(emptyStats(), '2027-01-04', 3)).toEqual({
@@ -34,6 +34,18 @@ test('a date that was already counted, or an earlier one, changes nothing', () =
 
     expect(win(stats, '2027-01-05')).toEqual(stats);
     expect(lose(stats, '2027-01-04')).toEqual(stats);
+});
+
+test('a game played with the clock set ahead does not block the days that follow', () => {
+    const ahead = win(emptyStats(), '2027-06-01');
+
+    expect(win(ahead, '2027-01-05')).toMatchObject({ played: 2, currentStreak: 1, lastPlayedDate: '2027-01-05' });
+});
+
+test('flying west does not count a date twice', () => {
+    const stats = win(win(emptyStats(), '2027-01-04'), '2027-01-05');
+
+    expect(win(stats, '2027-01-04')).toEqual(stats);
 });
 
 describe('visibleStreak', () => {

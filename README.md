@@ -34,7 +34,7 @@ Laravel 13, React, TypeScript, Tailwind CSS and Vite, exported to static files a
 
 - **`app/Players`** turns contradictory Wikidata facts into one clear answer per field. If a player has two clubs or two nations, the import stops and names him until an override settles it.
 - **`resources/js/engine`** holds every rule of the game as pure functions. It never touches React, the DOM, the clock or randomness, and ESLint enforces that.
-- **`resources/js/ui`** renders the engine. The search and the grid work with a keyboard and a screen reader, and no feedback relies on colour alone.
+- **`resources/js/ui`** renders the engine. Every part works with the keyboard, guesses and results are announced to screen readers, and no feedback relies on colour alone.
 
 ### Trade-offs
 

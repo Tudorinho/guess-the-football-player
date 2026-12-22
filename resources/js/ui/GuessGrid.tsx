@@ -1,9 +1,8 @@
 import type { JSX } from 'react';
-import { compare, type Feedback, type Mark } from '../engine/compare';
-import { ageOn } from '../engine/dates';
+import { compare, type Mark } from '../engine/compare';
 import { MAX_GUESSES, type Game } from '../engine/game';
 import type { DateKey, Player } from '../engine/types';
-import { MARK_NAMES, POSITION_NAMES } from './describe';
+import { describeDetails } from './describe';
 import { Icon } from './Icons';
 
 const COLUMNS = ['Nation', 'League', 'Club', 'Position', 'Age'] as const;
@@ -66,16 +65,8 @@ export function GuessGrid({ game }: { game: Game }): JSX.Element {
 
 function GuessRow({ guess, answer, date }: { guess: Player; answer: Player; date: DateKey }): JSX.Element {
     const feedback = compare(guess, answer, date);
-    const isTwin = !feedback.correct && COLUMNS.every((column) => markOf(feedback, column) === 'match');
-    const age = String(ageOn(guess.birthDate, date));
-
-    const values: Record<(typeof COLUMNS)[number], { text: string; spoken: string }> = {
-        Nation: { text: guess.nation.code, spoken: guess.nation.name },
-        League: { text: guess.league, spoken: guess.league },
-        Club: { text: guess.club, spoken: guess.club },
-        Position: { text: guess.position, spoken: POSITION_NAMES[guess.position] },
-        Age: { text: age, spoken: age },
-    };
+    const details = describeDetails(guess, feedback, date);
+    const isTwin = !feedback.correct && details.every(({ mark }) => mark === 'match');
 
     return (
         <tr role="row" className={ROW}>
@@ -97,35 +88,22 @@ function GuessRow({ guess, answer, date }: { guess: Player; answer: Player; date
                     )}
                 </span>
             </th>
-            {COLUMNS.map((column, index) => {
-                const mark = markOf(feedback, column);
-                const direction = column === 'Age' ? feedback.ageDirection : null;
-
-                return (
-                    <td
-                        key={column}
-                        role="cell"
-                        aria-label={[
-                            `${column}: ${values[column].spoken}`,
-                            MARK_NAMES[mark],
-                            ...(direction ? [`the mystery player is ${direction}`] : []),
-                        ].join(', ')}
-                        title={column === 'Nation' ? guess.nation.name : undefined}
-                        style={{ animationDelay: `${index * 90}ms` }}
-                        className={`flex min-h-14 min-w-0 animate-stick flex-col items-center justify-center gap-0.5 rounded-md px-0.5 py-1 text-center text-[0.6875rem] leading-tight font-semibold wrap-anywhere md:px-1.5 md:text-sm ${MARK_STYLES[mark]}`}
-                    >
-                        <span>{values[column].text}</span>
-                        <span className="flex items-center gap-0.5">
-                            <Icon name={mark} />
-                            {direction && <Icon name={direction === 'older' ? 'up' : 'down'} />}
-                        </span>
-                    </td>
-                );
-            })}
+            {details.map(({ name, text, label, mark, direction }, index) => (
+                <td
+                    key={name}
+                    role="cell"
+                    aria-label={label}
+                    title={name === 'Nation' ? guess.nation.name : undefined}
+                    style={{ animationDelay: `${index * 90}ms` }}
+                    className={`flex min-h-14 min-w-0 animate-stick flex-col items-center justify-center gap-0.5 rounded-md px-0.5 py-1 text-center text-[0.6875rem] leading-tight font-semibold wrap-anywhere md:px-1.5 md:text-sm ${MARK_STYLES[mark]}`}
+                >
+                    <span>{text}</span>
+                    <span className="flex items-center gap-0.5">
+                        <Icon name={mark} />
+                        {direction && <Icon name={direction === 'older' ? 'up' : 'down'} />}
+                    </span>
+                </td>
+            ))}
         </tr>
     );
-}
-
-function markOf(feedback: Feedback, column: (typeof COLUMNS)[number]): Mark {
-    return feedback[column.toLowerCase() as 'nation' | 'league' | 'club' | 'position' | 'age'];
 }

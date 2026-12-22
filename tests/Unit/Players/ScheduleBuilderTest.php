@@ -62,12 +62,12 @@ class ScheduleBuilderTest extends TestCase
         $this->build(null, $this->ids(100), '2027-01-04');
     }
 
-    public function test_frozen_ids_are_the_players_from_today_to_two_days_ahead(): void
+    public function test_frozen_ids_cover_every_time_zone_from_yesterday_to_two_days_ahead(): void
     {
         $schedule = new Schedule('2027-01-04', $this->ids(10));
 
-        $this->assertSame(['Q3', 'Q4', 'Q5'], $schedule->frozenIds(CarbonImmutable::parse('2027-01-06')));
-        $this->assertSame(['Q10'], $schedule->frozenIds(CarbonImmutable::parse('2027-01-13')));
+        $this->assertSame(['Q2', 'Q3', 'Q4', 'Q5'], $schedule->frozenIds(CarbonImmutable::parse('2027-01-06')));
+        $this->assertSame(['Q9', 'Q10'], $schedule->frozenIds(CarbonImmutable::parse('2027-01-13')));
         $this->assertSame(['Q1'], $schedule->frozenIds(CarbonImmutable::parse('2027-01-02')));
         $this->assertSame([], $schedule->frozenIds(CarbonImmutable::parse('2026-12-01')));
     }

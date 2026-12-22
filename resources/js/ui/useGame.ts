@@ -56,22 +56,29 @@ export function useGame({ players, schedule, store, now, random }: GameDeps): Ga
     const [practice, setPractice] = useState<Game | null>(null);
     const [stats, setStats] = useState(() => store.loadStats());
 
-    // The page may stay open past midnight; look at the clock again whenever someone returns to it.
+    // The page may stay open past midnight, or next to a second tab with the same game.
     useEffect(() => {
-        const checkDate = (): void => {
+        const catchUp = (): void => {
             const date = toDateKey(now());
             setToday(date);
-            setDaily((current) => (current.date !== date && current.guessIds.length === 0 ? openDaily(date) : current));
+            setDaily((current) =>
+                current.date !== date && current.guessIds.length === 0
+                    ? openDaily(date)
+                    : (store.loadDailyGame(current.date) ?? current),
+            );
+            setStats((current) => latestStats(store, current));
         };
 
-        window.addEventListener('focus', checkDate);
-        document.addEventListener('visibilitychange', checkDate);
+        window.addEventListener('focus', catchUp);
+        window.addEventListener('storage', catchUp);
+        document.addEventListener('visibilitychange', catchUp);
 
         return () => {
-            window.removeEventListener('focus', checkDate);
-            document.removeEventListener('visibilitychange', checkDate);
+            window.removeEventListener('focus', catchUp);
+            window.removeEventListener('storage', catchUp);
+            document.removeEventListener('visibilitychange', catchUp);
         };
-    }, [now, openDaily]);
+    }, [now, openDaily, store]);
 
     const newPractice = (): void => {
         const answerId = pickPracticeAnswer(players, dailyAnswerId(schedule, today, activeIds), random);
@@ -79,10 +86,19 @@ export function useGame({ players, schedule, store, now, random }: GameDeps): Ga
     };
 
     const guessDaily = (playerId: string): void => {
-        const next = addGuess(daily, playerId);
         const date = toDateKey(now());
-        setDaily(next);
+        const current = store.loadDailyGame(daily.date) ?? daily;
         setToday(date);
+
+        // Another tab may have finished this game, or guessed this player, in the meantime.
+        if (gameStatus(current) !== 'playing' || current.guessIds.includes(playerId)) {
+            setDaily(current);
+            setStats(latestStats(store, stats));
+            return;
+        }
+
+        const next = addGuess(current, playerId);
+        setDaily(next);
 
         // A game from an earlier day is not saved: another tab may already have today's.
         if (next.date === date) {
@@ -92,9 +108,8 @@ export function useGame({ players, schedule, store, now, random }: GameDeps): Ga
         const status = gameStatus(next);
 
         if (status !== 'playing') {
-            // Read the statistics again, because another tab may have changed them.
             const result = { date: next.date, won: status === 'won', guesses: next.guessIds.length };
-            const updated = recordResult(store.loadStats(), result);
+            const updated = recordResult(latestStats(store, stats), result, date);
             store.saveStats(updated);
             setStats(updated);
         }
@@ -126,4 +141,11 @@ export function useGame({ players, schedule, store, now, random }: GameDeps): Ga
         canStartToday: game.mode === 'daily' && game.date !== today && status !== 'playing',
         startToday: () => setDaily(openDaily(today)),
     };
+}
+
+/** What another tab may have saved; without working storage, what this page remembers. */
+function latestStats(store: Store, current: Stats): Stats {
+    const saved = store.loadStats();
+
+    return saved.lastPlayedDate === null ? current : saved;
 }

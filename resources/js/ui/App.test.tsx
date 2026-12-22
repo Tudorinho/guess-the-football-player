@@ -60,6 +60,16 @@ describe('guessing', () => {
         expect(screen.queryByRole('option')).not.toBeInTheDocument();
     });
 
+    test('searching for a player already guessed says so', async () => {
+        const { user, guess } = openGame();
+        await guess('Ben Bold');
+
+        await user.type(screen.getByRole('combobox'), 'ben');
+
+        expect(screen.getByText('You already guessed him.')).toBeVisible();
+        expect(screen.queryByText('No player by that name in this game.')).not.toBeInTheDocument();
+    });
+
     test('a different player with the same details is clearly wrong', async () => {
         const { guess } = openGame();
 
@@ -72,6 +82,47 @@ describe('guessing', () => {
         expect(row.getByRole('rowheader')).toHaveTextContent('Wrong player');
         expect(row.getByText('Same details, different player')).toBeVisible();
         expect(screen.getByRole('combobox')).toBeEnabled();
+    });
+});
+
+describe('without seeing the screen', () => {
+    const announced = (): string =>
+        screen
+            .getAllByRole('status')
+            .map((status) => status.textContent)
+            .join('');
+
+    test('every guess is read out, by an element that was there before', async () => {
+        const { guess } = openGame();
+        const before = screen.getAllByRole('status');
+        expect(announced()).toBe('');
+
+        await guess('Ben Bold');
+
+        expect(before.some((status) => status.isConnected && status.textContent !== '')).toBe(true);
+        expect(announced()).toBe(
+            'Ben Bold: wrong player. Nation: France, close. League: Ligue 1, no match. Club: Lyon, no match. ' +
+                'Position: Forward, match. Age: 26, close, the mystery player is older. 5 guesses left.',
+        );
+    });
+
+    test('the focus moves to the result, and then to the search of the next game', async () => {
+        const { user, guess } = openGame();
+        await user.click(screen.getByRole('button', { name: 'Practice' }));
+
+        await guess('Ben Bold');
+        expect(screen.getByRole('heading', { name: 'You found him in 1' })).toHaveFocus();
+
+        await user.click(screen.getByRole('button', { name: 'Practise with another player' }));
+        expect(screen.getByRole('combobox')).toHaveFocus();
+    });
+
+    test('opening the page on a finished game does not move the focus', async () => {
+        const { guess, reload } = openGame();
+        await guess('Ada Answer');
+        reload();
+
+        expect(document.body).toHaveFocus();
     });
 });
 
@@ -126,6 +177,39 @@ describe('coming back', () => {
         await guess('Ada Answer');
 
         expect(store.loadStats()).toMatchObject({ played: 1, won: 0 });
+    });
+
+    test('a second tab continues the same game instead of replacing it', async () => {
+        const { guess, store } = openGame();
+        await guess('Ben Bold');
+        const elsewhere = store.loadDailyGame('2027-01-04') as Game;
+        store.saveDailyGame({ ...elsewhere, guessIds: ['B', 'C'] });
+
+        await guess('Dan Dash');
+
+        expect(guessRows()).toHaveLength(3);
+        expect(store.loadDailyGame('2027-01-04')?.guessIds).toEqual(['B', 'C', 'D']);
+    });
+
+    test('a guess in an old tab cannot undo a game finished elsewhere', async () => {
+        const { guess, store } = openGame();
+        await guess('Ben Bold');
+        store.saveDailyGame({ ...(store.loadDailyGame('2027-01-04') as Game), guessIds: ['B', 'A'] });
+
+        await guess('Dan Dash');
+
+        expect(store.loadDailyGame('2027-01-04')?.guessIds).toEqual(['B', 'A']);
+        expect(screen.getByRole('heading', { name: 'You found him in 2' })).toBeVisible();
+    });
+
+    test('returning to a tab shows what was played in another one', async () => {
+        const { guess, store } = openGame();
+        await guess('Ben Bold');
+        store.saveDailyGame({ ...(store.loadDailyGame('2027-01-04') as Game), guessIds: ['B', 'A'] });
+
+        act(() => void window.dispatchEvent(new Event('focus')));
+
+        expect(screen.getByRole('heading', { name: 'You found him in 2' })).toBeVisible();
     });
 
     test('an unfinished game is dropped the next day', async () => {

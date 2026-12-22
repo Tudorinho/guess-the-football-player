@@ -24,6 +24,9 @@ export default tseslint.config(
                 'navigator',
                 'performance',
                 'crypto',
+                'globalThis',
+                'self',
+                'fetch',
             ],
             'no-restricted-syntax': [
                 'error',
@@ -35,6 +38,7 @@ export default tseslint.config(
                     selector: "MemberExpression[object.name='Date'][property.name='now']",
                     message: 'Pass the date in as an argument.',
                 },
+                { selector: "CallExpression[callee.name='Date']", message: 'Pass the date in as an argument.' },
                 {
                     selector: "NewExpression[callee.name='Date'][arguments.length=0]",
                     message: 'Pass the date in as an argument.',

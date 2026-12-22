@@ -71,6 +71,12 @@ test('win a game', async ({ page }) => {
     await expectGoodPage(page);
 });
 
+test('the sticker keeps its shape', async ({ page }) => {
+    const box = await page.getByRole('img', { name: 'The mystery player' }).boundingBox();
+
+    expect((box?.height ?? 0) / (box?.width ?? 1)).toBeLessThan(1.5);
+});
+
 test('lose a game', async ({ page }) => {
     for (const player of wrong) await guess(page, player);
 

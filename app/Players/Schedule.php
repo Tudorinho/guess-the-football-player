@@ -8,8 +8,11 @@ use JsonSerializable;
 /** One player id per day, starting on the launch date. */
 final readonly class Schedule implements JsonSerializable
 {
-    /** Today, tomorrow and the day after: wherever someone lives, their current puzzle is among them. */
-    private const FROZEN_DAYS = 3;
+    /** West of UTC it may still be yesterday. */
+    private const DAYS_BEHIND = 1;
+
+    /** East of UTC it may already be tomorrow; the day after leaves time to deploy. */
+    private const DAYS_AHEAD = 2;
 
     /** @param list<string> $playerIds */
     public function __construct(
@@ -34,13 +37,19 @@ final readonly class Schedule implements JsonSerializable
      */
     public function settledIds(CarbonImmutable $today): array
     {
-        return array_slice($this->playerIds, 0, max(0, $this->dayOf($today) + self::FROZEN_DAYS));
+        return array_slice($this->playerIds, 0, max(0, $this->dayOf($today) + self::DAYS_AHEAD + 1));
+    }
+
+    /** The first day that is still being played somewhere. */
+    public function firstOpenDay(CarbonImmutable $today): int
+    {
+        return max(0, $this->dayOf($today) - self::DAYS_BEHIND);
     }
 
     /** @return list<string> */
     public function frozenIds(CarbonImmutable $today): array
     {
-        return array_slice($this->settledIds($today), max(0, $this->dayOf($today)));
+        return array_slice($this->settledIds($today), $this->firstOpenDay($today));
     }
 
     /** @return array{launchDate: string, playerIds: list<string>} */

@@ -33,13 +33,13 @@ class DataValidatorTest extends TestCase
         $this->assertSame(['Q9, scheduled for 2027-01-05, does not exist.'], $this->problems([$this->player('Q1')], ['Q1', 'Q9']));
     }
 
-    public function test_it_reports_an_inactive_player_from_today_onwards(): void
+    public function test_it_reports_an_inactive_player_from_yesterday_onwards(): void
     {
         $players = [$this->player('Q1', active: false), $this->player('Q2', active: false)];
 
         $this->assertSame(
             ['Q2, scheduled for 2027-01-05, is not active.'],
-            $this->problems($players, ['Q1', 'Q2'], today: '2027-01-05'),
+            $this->problems($players, ['Q1', 'Q2'], today: '2027-01-06'),
         );
     }
 

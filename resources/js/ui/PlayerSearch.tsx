@@ -6,17 +6,25 @@ interface Props {
     pool: Player[];
     guessedIds: string[];
     onGuess(playerId: string): void;
+    autoFocus: boolean;
 }
 
 /** Few enough to stay above the keyboard on most phones. */
 const SUGGESTIONS = 6;
 
-export function PlayerSearch({ pool, guessedIds, onGuess }: Props): JSX.Element {
+export function PlayerSearch({ pool, guessedIds, onGuess, autoFocus }: Props): JSX.Element {
     const id = useId();
     const [query, setQuery] = useState('');
     const [active, setActive] = useState(-1);
     const matches = useMemo(() => searchPlayers(pool, query, guessedIds, SUGGESTIONS), [pool, query, guessedIds]);
     const isOpen = matches.length > 0;
+
+    const message = (): string => {
+        if (query.trim() === '' || isOpen) return '';
+        return searchPlayers(pool, query, []).length > 0
+            ? 'You already guessed him.'
+            : 'No player by that name in this game.';
+    };
 
     const choose = (player: Player): void => {
         setQuery('');
@@ -52,6 +60,7 @@ export function PlayerSearch({ pool, guessedIds, onGuess }: Props): JSX.Element 
             <div className="relative">
                 <input
                     role="combobox"
+                    autoFocus={autoFocus}
                     aria-label="Search for a player"
                     aria-autocomplete="list"
                     aria-expanded={isOpen}
@@ -92,7 +101,7 @@ export function PlayerSearch({ pool, guessedIds, onGuess }: Props): JSX.Element 
                 </ul>
             </div>
             <p role="status" className="mt-2 min-h-6 text-white">
-                {query.trim() !== '' && !isOpen ? 'No player by that name in this game.' : ''}
+                {message()}
             </p>
         </div>
     );

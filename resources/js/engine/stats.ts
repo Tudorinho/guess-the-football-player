@@ -30,8 +30,12 @@ export function emptyStats(): Stats {
 }
 
 /** Counts each date once, so a reload or a second tab cannot record the same game again. */
-export function recordResult(stats: Stats, { date, won, guesses }: DailyResult): Stats {
-    if (stats.lastPlayedDate !== null && date <= stats.lastPlayedDate) {
+export function recordResult(stats: Stats, { date, won, guesses }: DailyResult, today: DateKey): Stats {
+    // A last date in the future comes from a device whose clock was wrong. One day ahead is real,
+    // though: it happens to people who travel west.
+    const { lastPlayedDate } = stats;
+
+    if (lastPlayedDate !== null && lastPlayedDate <= addDays(today, 1) && date <= lastPlayedDate) {
         return stats;
     }
 

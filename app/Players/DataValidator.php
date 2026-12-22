@@ -48,7 +48,7 @@ final class DataValidator
     {
         $problems = [];
         $activity = array_column($players, 'active', 'id');
-        $firstOpenDay = $schedule->dayOf($today);
+        $firstOpenDay = $schedule->firstOpenDay($today);
         $lastUsed = [];
 
         foreach ($schedule->playerIds as $day => $id) {

@@ -23,7 +23,7 @@ describe('what was saved comes back', () => {
     });
 
     test('the statistics', () => {
-        const stats = recordResult(emptyStats(), { date: today, won: true, guesses: 2 });
+        const stats = recordResult(emptyStats(), { date: today, won: true, guesses: 2 }, today);
         store.saveStats(stats);
         expect(store.loadStats()).toEqual(stats);
     });

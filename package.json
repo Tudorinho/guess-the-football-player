@@ -11,7 +11,8 @@
         "export": "node scripts/check-no-dev-server.mjs && vite build && php artisan export",
         "serve:export": "node e2e/server.mjs",
         "balance": "tsx scripts/balance.ts",
-        "format": "prettier --write --log-level warn ."
+        "format": "prettier --write --log-level warn .",
+        "e2e": "playwright test"
     },
     "devDependencies": {
         "@axe-core/playwright": "^4.14.1",

@@ -22,8 +22,8 @@ export function PlayerSearch({ pool, guessedIds, onGuess, autoFocus }: Props): J
     const message = (): string => {
         if (query.trim() === '' || isOpen) return '';
         return searchPlayers(pool, query, []).length > 0
-            ? 'You already guessed him.'
-            : 'No player by that name in this game.';
+            ? "You've already guessed him."
+            : 'There is no player with that name in this game.';
     };
 
     const choose = (player: Player): void => {

@@ -6,7 +6,7 @@ A daily football guessing game with a coach that tells you how good each guess r
 
 ![A finished game: four guesses compared with the mystery player, followed by the coach's report](docs/screenshot.png)
 
-You have six guesses to find a mystery footballer. After each one you see how his nation, league, club, position and age compare. Everyone gets the same player each day, and practice mode has no limit.
+You have six guesses to find a mystery footballer. After each one you see how his country, league, club, position and age compare. Everyone gets the same player each day, and practice mode has no limit.
 
 ## The coach
 
@@ -16,7 +16,7 @@ When a game ends, the coach rates every guess. The first guess in the screenshot
 2. Players who give the same feedback cannot be told apart, so they form a group. If the answer is in a group of size _g_, then _g_ players are left.
 3. An answer falls in a group of size _g_ with a chance of _g / n_, so a guess leaves **Σ g² / n** players on average. For Merino, that is 9.1.
 
-The best guess is the one that leaves the fewest players on average. No first guess beats 9.1, so the coach has nothing to add. Comparing the average with what was really left separates skill from luck.
+The best guess is the one that leaves the fewest players on average. No first guess beats 9.1, so the coach says there was no better guess. Comparing the average with what was really left separates skill from luck.
 
 I first planned to rank guesses by entropy, as many Wordle solvers do. It can disagree with the average number of players left, so the coach could have recommended a guess while showing a worse number for it. Using one measure for both avoids that.
 

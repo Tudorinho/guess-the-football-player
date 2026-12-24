@@ -31,9 +31,7 @@ export function StatsDialog({ stats, today, onClose }: { stats: Stats; today: Da
                     </li>
                 ))}
             </ol>
-            <p className="mt-5 text-sm text-soft">
-                Only daily puzzles count. The statistics are saved in this browser.
-            </p>
+            <p className="mt-5 text-sm text-soft">Only daily games count. Your statistics are saved in this browser.</p>
         </Dialog>
     );
 }

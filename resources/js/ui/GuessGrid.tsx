@@ -5,7 +5,7 @@ import type { DateKey, Player } from '../engine/types';
 import { describeDetails } from './describe';
 import { Icon } from './Icons';
 
-const COLUMNS = ['Nation', 'League', 'Club', 'Position', 'Age'] as const;
+const COLUMNS = ['Country', 'League', 'Club', 'Position', 'Age'] as const;
 
 const MARK_STYLES: Record<Mark, string> = {
     match: 'bg-match text-white',
@@ -93,7 +93,7 @@ function GuessRow({ guess, answer, date }: { guess: Player; answer: Player; date
                     key={name}
                     role="cell"
                     aria-label={label}
-                    title={name === 'Nation' ? guess.nation.name : undefined}
+                    title={name === 'Country' ? guess.nation.name : undefined}
                     style={{ animationDelay: `${index * 90}ms` }}
                     className={`flex min-h-14 min-w-0 animate-stick flex-col items-center justify-center gap-0.5 rounded-md px-0.5 py-1 text-center text-[0.6875rem] leading-tight font-semibold wrap-anywhere md:px-1.5 md:text-sm ${MARK_STYLES[mark]}`}
                 >

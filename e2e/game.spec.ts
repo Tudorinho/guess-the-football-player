@@ -65,7 +65,7 @@ test('win a game', async ({ page }) => {
     await expectGoodPage(page);
     await guess(page, answer);
 
-    await expect(page.getByRole('heading', { name: 'You found him in 2' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'You found him in 2 guesses' })).toBeVisible();
     await expect(page.getByRole('img', { name: answer.name })).toBeVisible();
     await expect(page.getByText(/^Correct!/)).toBeVisible();
     await expectGoodPage(page);
@@ -91,7 +91,7 @@ test('reload in the middle of a game', async ({ page }) => {
 
     await expect(page.getByRole('rowheader', { name: (wrong[0] as Player).name })).toBeVisible();
     await guess(page, answer);
-    await expect(page.getByRole('heading', { name: 'You found him in 2' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'You found him in 2 guesses' })).toBeVisible();
 });
 
 test('open and close the dialogs, and keep the chosen theme', async ({ page }) => {

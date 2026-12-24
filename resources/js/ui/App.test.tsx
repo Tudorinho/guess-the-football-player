@@ -21,7 +21,7 @@ describe('guessing', () => {
                 .getAllByRole('cell')
                 .map((cell) => cell.getAttribute('aria-label')),
         ).toEqual([
-            'Nation: France, close',
+            'Country: France, close',
             'League: Ligue 1, no match',
             'Club: Lyon, no match',
             'Position: Forward, match',
@@ -47,7 +47,7 @@ describe('guessing', () => {
         await user.type(screen.getByRole('combobox'), 'nobody{Enter}');
 
         expect(guessRows()).toHaveLength(0);
-        expect(screen.getByText('No player by that name in this game.')).toBeVisible();
+        expect(screen.getByText('There is no player with that name in this game.')).toBeVisible();
     });
 
     test('the search forgets the text after a guess and hides players already guessed', async () => {
@@ -66,8 +66,8 @@ describe('guessing', () => {
 
         await user.type(screen.getByRole('combobox'), 'ben');
 
-        expect(screen.getByText('You already guessed him.')).toBeVisible();
-        expect(screen.queryByText('No player by that name in this game.')).not.toBeInTheDocument();
+        expect(screen.getByText("You've already guessed him.")).toBeVisible();
+        expect(screen.queryByText('There is no player with that name in this game.')).not.toBeInTheDocument();
     });
 
     test('a different player with the same details is clearly wrong', async () => {
@@ -101,7 +101,7 @@ describe('without seeing the screen', () => {
 
         expect(before.some((status) => status.isConnected && status.textContent !== '')).toBe(true);
         expect(announced()).toBe(
-            'Ben Bold: wrong player. Nation: France, close. League: Ligue 1, no match. Club: Lyon, no match. ' +
+            'Ben Bold: wrong player. Country: France, close. League: Ligue 1, no match. Club: Lyon, no match. ' +
                 'Position: Forward, match. Age: 26, close, the mystery player is older. 5 guesses left.',
         );
     });
@@ -111,9 +111,9 @@ describe('without seeing the screen', () => {
         await user.click(screen.getByRole('button', { name: 'Practice' }));
 
         await guess('Ben Bold');
-        expect(screen.getByRole('heading', { name: 'You found him in 1' })).toHaveFocus();
+        expect(screen.getByRole('heading', { name: 'You found him in 1 guess' })).toHaveFocus();
 
-        await user.click(screen.getByRole('button', { name: 'Practise with another player' }));
+        await user.click(screen.getByRole('button', { name: 'Guess another player' }));
         expect(screen.getByRole('combobox')).toHaveFocus();
     });
 
@@ -134,7 +134,7 @@ describe('the end of a game', () => {
         expect(screen.queryByText(/Ada Answer/)).not.toBeInTheDocument();
         await guess('Ada Answer');
 
-        expect(screen.getByRole('heading', { name: 'You found him in 2' })).toBeVisible();
+        expect(screen.getByRole('heading', { name: 'You found him in 2 guesses' })).toBeVisible();
         expect(screen.getByRole('img', { name: /Ada Answer/ })).toBeInTheDocument();
         expect(screen.queryByRole('combobox')).not.toBeInTheDocument();
     });
@@ -166,7 +166,7 @@ describe('coming back', () => {
         reload();
         reload();
 
-        expect(screen.getByRole('heading', { name: 'You found him in 1' })).toBeVisible();
+        expect(screen.getByRole('heading', { name: 'You found him in 1 guess' })).toBeVisible();
         expect(store.loadStats()).toMatchObject({ played: 1, won: 1 });
     });
 
@@ -199,7 +199,7 @@ describe('coming back', () => {
         await guess('Dan Dash');
 
         expect(store.loadDailyGame('2027-01-04')?.guessIds).toEqual(['B', 'A']);
-        expect(screen.getByRole('heading', { name: 'You found him in 2' })).toBeVisible();
+        expect(screen.getByRole('heading', { name: 'You found him in 2 guesses' })).toBeVisible();
     });
 
     test('returning to a tab shows what was played in another one', async () => {
@@ -209,7 +209,7 @@ describe('coming back', () => {
 
         act(() => void window.dispatchEvent(new Event('focus')));
 
-        expect(screen.getByRole('heading', { name: 'You found him in 2' })).toBeVisible();
+        expect(screen.getByRole('heading', { name: 'You found him in 2 guesses' })).toBeVisible();
     });
 
     test('an unfinished game is dropped the next day', async () => {
@@ -233,14 +233,14 @@ describe('a page left open past midnight', () => {
         await guess('Caio Cruz');
         setDate('2027-01-05');
         lookAgain();
-        expect(screen.queryByRole('button', { name: "Play today's puzzle" })).not.toBeInTheDocument();
+        expect(screen.queryByRole('button', { name: "Play today's game" })).not.toBeInTheDocument();
         await guess('Ada Answer');
 
         expect(store.loadStats()).toMatchObject({ played: 1, lastPlayedDate: '2027-01-04' });
-        await user.click(screen.getByRole('button', { name: "Play today's puzzle" }));
+        await user.click(screen.getByRole('button', { name: "Play today's game" }));
         expect(guessRows()).toHaveLength(0);
         await guess('Ben Bold');
-        expect(screen.getByRole('heading', { name: 'You found him in 1' })).toBeVisible();
+        expect(screen.getByRole('heading', { name: 'You found him in 1 guess' })).toBeVisible();
         expect(store.loadStats()).toMatchObject({ played: 2, currentStreak: 2 });
     });
 
@@ -263,7 +263,7 @@ describe('a page left open past midnight', () => {
         lookAgain();
         await guess('Ben Bold');
 
-        expect(screen.getByRole('heading', { name: 'You found him in 1' })).toBeVisible();
+        expect(screen.getByRole('heading', { name: 'You found him in 1 guess' })).toBeVisible();
     });
 });
 
@@ -276,7 +276,7 @@ describe('practice', () => {
         expect(guessRows()).toHaveLength(0);
 
         await guess('Ben Bold'); // the first player who is not the daily answer
-        expect(screen.getByRole('heading', { name: 'You found him in 1' })).toBeVisible();
+        expect(screen.getByRole('heading', { name: 'You found him in 1 guess' })).toBeVisible();
         expect(store.loadStats().played).toBe(0);
 
         await user.click(screen.getByRole('button', { name: 'Daily' }));
@@ -289,7 +289,7 @@ describe('practice', () => {
         await user.click(screen.getByRole('button', { name: 'Practice' }));
         await guess('Ben Bold');
 
-        await user.click(screen.getByRole('button', { name: 'Practise with another player' }));
+        await user.click(screen.getByRole('button', { name: 'Guess another player' }));
 
         expect(guessRows()).toHaveLength(0);
         expect(screen.getByRole('combobox')).toBeEnabled();

@@ -8,7 +8,7 @@ const LEGEND: { mark: Mark; style: string; text: string }[] = [
     {
         mark: 'close',
         style: 'bg-close text-close-ink',
-        text: 'Close: a nation from the same confederation, such as UEFA, or an age within two years.',
+        text: 'Close: a country from the same football region, such as Europe, or an age at most two years apart.',
     },
     { mark: 'miss', style: 'bg-miss text-ink', text: 'Different.' },
 ];
@@ -16,7 +16,10 @@ const LEGEND: { mark: Mark; style: string; text: string }[] = [
 export function HelpDialog({ onClose }: { onClose(): void }): JSX.Element {
     return (
         <Dialog title="How to play" onClose={onClose}>
-            <p>Find the mystery footballer in six guesses. After each guess, you see how his details compare:</p>
+            <p>
+                You have six guesses to find the mystery player. After each one, you see what your player has in common
+                with him:
+            </p>
             <ul className="mt-4 space-y-3">
                 {LEGEND.map(({ mark, style, text }) => (
                     <li key={mark} className="flex items-center gap-3">
@@ -31,16 +34,17 @@ export function HelpDialog({ onClose }: { onClose(): void }): JSX.Element {
                         <Icon name="up" />
                         <Icon name="down" />
                     </span>
-                    Up means the mystery player is older than your guess, down means younger.
+                    An up arrow means the mystery player is older than your guess. A down arrow means he is younger.
                 </li>
             </ul>
+            <p className="mt-4">Positions: GK is a goalkeeper, DF a defender, MF a midfielder and FW a forward.</p>
             <p className="mt-4">
-                Two players can share all five details. If everything matches but the game goes on, look for someone
-                just like him.
+                Sometimes two players have the same five details. If all five match but you haven&apos;t won, look for
+                another player with the same details.
             </p>
             <p className="mt-4">
-                There is one daily player for everyone, and a new one at midnight. When the game ends, the coach shows
-                how good each guess was.
+                Everyone gets the same daily player, and a new one comes at midnight. In Practice, you can play as many
+                games as you like. When a game ends, the coach tells you how good each guess was.
             </p>
         </Dialog>
     );

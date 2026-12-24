@@ -118,22 +118,22 @@ export function App({ deps }: { deps: GameDeps }): JSX.Element {
                                         className="font-display text-lg text-balance outline-none md:text-3xl"
                                     >
                                         {status === 'won'
-                                            ? `You found him in ${game.guessIds.length}`
+                                            ? `You found him in ${game.guessIds.length} ${game.guessIds.length === 1 ? 'guess' : 'guesses'}`
                                             : `It was ${answer.name}`}
                                     </h2>
                                     {mode === 'daily' && !canStartToday && (
-                                        <p className="mt-2">There is a new player at midnight.</p>
+                                        <p className="mt-2">Come back tomorrow for a new player.</p>
                                     )}
                                     <div className="mt-4 flex flex-wrap items-start gap-3">
                                         <ShareButton key={gameKey} game={game} className={BUTTON} />
                                         {canStartToday && (
                                             <button type="button" className={BUTTON} onClick={startWith(startToday)}>
-                                                Play today&apos;s puzzle
+                                                Play today&apos;s game
                                             </button>
                                         )}
                                         {mode === 'practice' && (
                                             <button type="button" className={BUTTON} onClick={startWith(newPractice)}>
-                                                Practise with another player
+                                                Guess another player
                                             </button>
                                         )}
                                     </div>

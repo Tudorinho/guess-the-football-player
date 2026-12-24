@@ -9,7 +9,7 @@ const names = { guess: 'Bukayo Saka', best: 'Mohamed Salah' };
 describe('describeTurn', () => {
     test('compares what a guess left with what it, and the best one, would leave on average', () => {
         expect(describeTurn(turn, names, false)).toBe(
-            'Bukayo Saka narrowed 180 players to 24. Expected: 31. Best guess was Mohamed Salah, expected: 19.',
+            'After Bukayo Saka, 24 of 180 players could still be the answer. The average for this guess is 31. The best guess was Mohamed Salah, with an average of 19.',
         );
     });
 
@@ -20,19 +20,27 @@ describe('describeTurn', () => {
             false,
         );
 
-        expect(text).toContain('Expected: 31.3.');
-        expect(text).toContain('expected: 9.');
+        expect(text).toContain('The average for this guess is 31.3.');
+        expect(text).toContain('with an average of 9.');
     });
 
     test('says when no guess was better, also when the difference is too small to show', () => {
         const text = describeTurn({ ...turn, best: { playerId: 'salah', expected: 30.99 } }, names, false);
 
-        expect(text).toBe("Bukayo Saka narrowed 180 players to 24. Expected: 31. You couldn't have guessed better.");
+        expect(text).toBe(
+            'After Bukayo Saka, 24 of 180 players could still be the answer. The average for this guess is 31. There was no better guess.',
+        );
+    });
+
+    test('says "only 1" when a single player was left', () => {
+        expect(describeTurn({ ...turn, before: 9, after: 1 }, names, false)).toMatch(
+            /^After Bukayo Saka, only 1 of 9 players could still be the answer\./,
+        );
     });
 
     test('says when a guess ruled nobody out', () => {
         expect(describeTurn({ ...turn, before: 24 }, names, false)).toMatch(
-            /^Bukayo Saka ruled nobody out: 24 players were still possible\./,
+            /^After Bukayo Saka, all 24 players could still be the answer\./,
         );
         expect(
             describeTurn(
@@ -40,7 +48,7 @@ describe('describeTurn', () => {
                 names,
                 false,
             ),
-        ).toBe('Bukayo Saka ruled nobody out: only Mohamed Salah was still possible.');
+        ).toBe("Bukayo Saka couldn't be the answer: only Mohamed Salah was still possible.");
     });
 
     test('the winning guess starts with "Correct!"', () => {
@@ -50,7 +58,9 @@ describe('describeTurn', () => {
                 names,
                 true,
             ),
-        ).toBe('Correct! 3 players were still possible. Expected: 1.7. Best guess was Mohamed Salah, expected: 1.');
+        ).toBe(
+            'Correct! There were still 3 possible players. The average for this guess is 1.7. The best guess was Mohamed Salah, with an average of 1.',
+        );
         expect(
             describeTurn(
                 { ...turn, before: 1, after: 1, expected: 1, best: { playerId: 'saka', expected: 1 } },
@@ -74,7 +84,7 @@ describe('in the game', () => {
         await guess('Ada Answer');
 
         expect(screen.getByRole('heading', heading)).toBeVisible();
-        expect(screen.getByText(/^Ben Bold narrowed 8 players to/)).toBeVisible();
+        expect(screen.getByText(/^After Ben Bold, .* of 8 players/)).toBeVisible();
         expect(screen.getByText(/^Correct!/)).toBeVisible();
     });
 

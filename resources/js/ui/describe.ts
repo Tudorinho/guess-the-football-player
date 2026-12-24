@@ -21,7 +21,7 @@ export function initials(name: string): string {
 }
 
 export interface Detail {
-    name: 'Nation' | 'League' | 'Club' | 'Position' | 'Age';
+    name: 'Country' | 'League' | 'Club' | 'Position' | 'Age';
     /** Short, for a narrow cell. */
     text: string;
     /** Complete, for a screen reader: 'Age: 26, close, the mystery player is older'. */
@@ -43,7 +43,7 @@ export function describeDetails(guess: Player, feedback: Feedback, date: DateKey
     };
 
     return [
-        detail('Nation', guess.nation.code, feedback.nation, guess.nation.name),
+        detail('Country', guess.nation.code, feedback.nation, guess.nation.name),
         detail('League', guess.league, feedback.league),
         detail('Club', guess.club, feedback.club),
         detail('Position', guess.position, feedback.position, POSITION_NAMES[guess.position]),

@@ -16,8 +16,8 @@ export function CoachReport({ game }: { game: Game }): JSX.Element {
                 How good were your guesses?
             </h2>
             <p className="mt-2 max-w-[60ch] text-soft">
-                Expected is how many players a guess leaves on average, whoever the answer is. Lower is better. If fewer
-                were left than expected, you were lucky.
+                After a good guess, only a few players can still be the answer. The average is how many a guess usually
+                leaves. If yours left fewer, you were lucky.
             </p>
             <ol className="mt-5 space-y-1.5">
                 {turns.map((turn) => (
@@ -51,7 +51,7 @@ export function describeTurn(
     if (before === 1) {
         return isAnswer
             ? 'Correct! He was the only player still possible.'
-            : `${names.guess} ruled nobody out: only ${names.best} was still possible.`;
+            : `${names.guess} couldn't be the answer: only ${names.best} was still possible.`;
     }
 
     // Compared as shown, so the coach never prefers a guess that looks equally good.
@@ -59,13 +59,13 @@ export function describeTurn(
 
     return [
         isAnswer
-            ? `Correct! ${before} players were still possible.`
+            ? `Correct! There were still ${before} possible players.`
             : before === after
-              ? `${names.guess} ruled nobody out: ${before} players were still possible.`
-              : `${names.guess} narrowed ${before} players to ${after}.`,
-        `Expected: ${number.format(expected)}.`,
+              ? `After ${names.guess}, all ${before} players could still be the answer.`
+              : `After ${names.guess}, ${after === 1 ? 'only 1' : after} of ${before} players could still be the answer.`,
+        `The average for this guess is ${number.format(expected)}.`,
         isBest
-            ? "You couldn't have guessed better."
-            : `Best guess was ${names.best}, expected: ${number.format(best.expected)}.`,
+            ? 'There was no better guess.'
+            : `The best guess was ${names.best}, with an average of ${number.format(best.expected)}.`,
     ].join(' ');
 }

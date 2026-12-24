@@ -95,7 +95,7 @@ describe('help', () => {
 
         const dialog = within(screen.getByRole('dialog', { name: 'How to play' }));
         expect(dialog.getByText(/six guesses/)).toBeVisible();
-        expect(dialog.getByText(/share all five details/)).toBeVisible();
+        expect(dialog.getByText(/have the same five details/)).toBeVisible();
         await user.click(dialog.getByRole('button', { name: 'Close' }));
         expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
     });
